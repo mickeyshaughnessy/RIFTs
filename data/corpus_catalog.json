@@ -1,0 +1,306 @@
+[
+  {
+    "id": 0,
+    "path": "corpus/characters/notable_figures.md",
+    "title": "Notable Figures (public lore names)",
+    "category": "characters",
+    "chars": 1116,
+    "preview": "# Notable Figures (public lore names)  **Category:** characters/npcs   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  | Name | Role | |------|------| | Emperor Prosek (Karl / family) | CS dictatorship leadership | | Erin Tarn | Famous rogue scholar / cri"
+  },
+  {
+    "id": 1,
+    "path": "corpus/characters/occ_catalog.md",
+    "title": "Occupational & Racial Character Classes (catalog)",
+    "category": "characters",
+    "chars": 1259,
+    "preview": "# Occupational & Racial Character Classes (catalog)  **Category:** characters/classes   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  > Structural catalog for scenario casting \u2014 not full stat blocks (those remain > in commercial books).  ## Men of Arms "
+  },
+  {
+    "id": 2,
+    "path": "corpus/factions/archies_three.md",
+    "title": "A.R.C.H.I.E. Three (Archie)",
+    "category": "factions",
+    "chars": 440,
+    "preview": "# A.R.C.H.I.E. Three (Archie)  **Category:** factions/hidden   **Region tags:** northeast, maryland_themes, deep_state_tech   **Sources:** 1d6chan-rifts   **Retrieved:** 2026-08-06  Pre-Rifts AI with robot factories; subtle world-domination schemes; Shemarrian \"D-Bee\" warrior wom"
+  },
+  {
+    "id": 3,
+    "path": "corpus/factions/black_market.md",
+    "title": "Black Market",
+    "category": "factions",
+    "chars": 415,
+    "preview": "# Black Market  **Category:** factions/criminal   **Region tags:** continent_wide   **Sources:** grok-synthesis (structural), public setting commentary   **Retrieved:** 2026-08-06  Shadow networks for illegal books, magic items, D-Bee smuggling, pre-Rifts tech, and Coalition cont"
+  },
+  {
+    "id": 4,
+    "path": "corpus/factions/coalition_states.md",
+    "title": "Coalition States (CS)",
+    "category": "factions",
+    "chars": 1192,
+    "preview": "# Coalition States (CS)  **Category:** factions/major   **Region tags:** north_america, midwest, northeast_adjacent   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Public summary  The strongest human military power in North America. Capital **Chi-Tow"
+  },
+  {
+    "id": 5,
+    "path": "corpus/factions/cyber_knights.md",
+    "title": "Cyber-Knights",
+    "category": "factions",
+    "chars": 407,
+    "preview": "# Cyber-Knights  **Category:** factions/order   **Region tags:** north_america, frontier   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Psychic warrior-knights: defenders of the weak, psi-swords, cybernetic armor implants. Paladin/Jedi-adjacent. Often "
+  },
+  {
+    "id": 6,
+    "path": "corpus/factions/federation_of_magic.md",
+    "title": "Federation of Magic",
+    "category": "factions",
+    "chars": 793,
+    "preview": "# Federation of Magic  **Category:** factions/major   **Region tags:** magic_zone, ohio_valley, northeast_adjacent   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Loose confederation of magic-using powers in the **Magic Zone** (Kentucky, parts of Ohio, "
+  },
+  {
+    "id": 7,
+    "path": "corpus/factions/free_quebec.md",
+    "title": "Free Quebec",
+    "category": "factions",
+    "chars": 405,
+    "preview": "# Free Quebec  **Category:** factions/major   **Region tags:** northeast, canada   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Former Coalition State; seceded. Famous for massive **Glitter Boy** forces and French cultural flavor. Can be CS rival, cold"
+  },
+  {
+    "id": 8,
+    "path": "corpus/factions/lazlo.md",
+    "title": "Lazlo",
+    "category": "factions",
+    "chars": 559,
+    "preview": "# Lazlo  **Category:** factions/city_state   **Region tags:** northeast, canada, great_lakes   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Built on ruins of **Toronto**. Named for Victor Lazlo (pre-Rifts paranormal scholar). Melting pot of humans, D-B"
+  },
+  {
+    "id": 9,
+    "path": "corpus/factions/northern_gun.md",
+    "title": "Northern Gun / Ishpeming & Manistique",
+    "category": "factions",
+    "chars": 531,
+    "preview": "# Northern Gun / Ishpeming & Manistique  **Category:** factions/mercantile   **Region tags:** great_lakes, michigan   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Industrial weapons superpower of the Upper Peninsula / Michigan corridor. **Northern Gun*"
+  },
+  {
+    "id": 10,
+    "path": "corpus/factions/splugorth_atlantis.md",
+    "title": "Splugorth / Atlantis",
+    "category": "factions",
+    "chars": 532,
+    "preview": "# Splugorth / Atlantis  **Category:** factions/extradimensional   **Region tags:** atlantic, coastal_raids, megaverse   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Atlantis returned after the cataclysm, dominated by **Splugorth** alien intelligences ("
+  },
+  {
+    "id": 11,
+    "path": "corpus/factions/tolkeen.md",
+    "title": "Tolkeen (fallen / wartime)",
+    "category": "factions",
+    "chars": 418,
+    "preview": "# Tolkeen (fallen / wartime)  **Category:** factions/city_state   **Region tags:** minnesota, upper_midwest   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Magic-accepting kingdom near old Minneapolis region. Major war with Coalition (~109 P.A.) ends in"
+  },
+  {
+    "id": 12,
+    "path": "corpus/factions/vampire_kingdoms.md",
+    "title": "Vampire Kingdoms",
+    "category": "factions",
+    "chars": 376,
+    "preview": "# Vampire Kingdoms  **Category:** factions/supernatural   **Region tags:** mexico, southwest   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  Mexico largely dominated by vampire intelligences and kingdoms; humans as food/vassals. Rio Grande as a relative barrier theme "
+  },
+  {
+    "id": 13,
+    "path": "corpus/locations/chi_town_burbs.md",
+    "title": "Chi-Town and the 'Burbs",
+    "category": "locations",
+    "chars": 744,
+    "preview": "# Chi-Town and the 'Burbs  **Category:** locations/north_america   **Region:** midwest / northeastern theater   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Chi-Town  Massive fortress-arcology capital of the Coalition. Safe, stratified, and propagan"
+  },
+  {
+    "id": 14,
+    "path": "corpus/locations/dinosaur_swamp.md",
+    "title": "Dinosaur Swamp (southeast expansion)",
+    "category": "locations",
+    "chars": 378,
+    "preview": "# Dinosaur Swamp (southeast expansion)  **Category:** locations/southeast   **Sources:** wikipedia-rifts (book list / setting)   **Retrieved:** 2026-08-06  Southeast wilds overrun by dinosaurs and dimensional ecology. Use when NE campaigns travel south along the coast or chase a "
+  },
+  {
+    "id": 15,
+    "path": "corpus/locations/lazlo_city.md",
+    "title": "Lazlo (city)",
+    "category": "locations",
+    "chars": 473,
+    "preview": "# Lazlo (city)  **Category:** locations/northeast   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  Scholarly, multi-species city-state on Toronto's bones. Libraries, TW labs, diplomatic headaches with CS and Free Quebec.  ## Scenario seeds (original)  1. Debate council"
+  },
+  {
+    "id": 16,
+    "path": "corpus/locations/madhaven.md",
+    "title": "Madhaven (Manhattan ruins)",
+    "category": "locations",
+    "chars": 536,
+    "preview": "# Madhaven (Manhattan ruins)  **Category:** locations/northeast   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Manhattan slammed into the coast as a peninsula of haunted ruins. Madness, mutants, spirits \u2014 most people avoid it. Perfect megadungeon / hor"
+  },
+  {
+    "id": 17,
+    "path": "corpus/locations/magic_zone.md",
+    "title": "The Magic Zone",
+    "category": "locations",
+    "chars": 660,
+    "preview": "# The Magic Zone  **Category:** locations/north_america   **Region:** ohio_valley / kentucky / multi-state   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Ley-line saturated region east of the Mississippi (broadly Ohio Valley). Home to Federation of Mag"
+  },
+  {
+    "id": 18,
+    "path": "corpus/locations/northern_frontier_ne.md",
+    "title": "Northeastern Wilds (composite)",
+    "category": "locations",
+    "chars": 694,
+    "preview": "# Northeastern Wilds (composite)  **Category:** locations/northeast   **Sources:** grok-synthesis   **Retrieved:** 2026-08-06  Composite play region for campaigns linking Free Quebec, Lazlo, Iron Heart, Great Lakes shipping, Tundra Ranger trails, and coastal Splugorth raids.  Inc"
+  },
+  {
+    "id": 19,
+    "path": "corpus/locations/st_louis_gateway.md",
+    "title": "St. Louis Gateway Rift",
+    "category": "locations",
+    "chars": 502,
+    "preview": "# St. Louis Gateway Rift  **Category:** locations/north_america   **Sources:** 1d6chan-rifts   **Retrieved:** 2026-08-06  Permanent rift associated with the Gateway Arch region. Coalition fortifies and studies it. The rest of old St. Louis is ruin and wild magic.  ## Scenario see"
+  },
+  {
+    "id": 20,
+    "path": "corpus/lore/calendar_pa.md",
+    "title": "Post-Apocalypse (P.A.) Calendar",
+    "category": "lore",
+    "chars": 678,
+    "preview": "# Post-Apocalypse (P.A.) Calendar  **Category:** lore/timeline   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  The **P.A.** calendar is commonly tied to the founding of the **Coalition States** (often cited near 2286 CE). Many published adventures center around **~101"
+  },
+  {
+    "id": 21,
+    "path": "corpus/lore/great_cataclysm.md",
+    "title": "The Great Cataclysm",
+    "category": "lore",
+    "chars": 946,
+    "preview": "# The Great Cataclysm  **Category:** lore/history   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Summary  At the height of human technological and social achievement, a cascade of natural disasters (storms, quakes, tsunamis, volcanoes) kills million"
+  },
+  {
+    "id": 22,
+    "path": "corpus/lore/ley_lines_and_rifts.md",
+    "title": "Ley Lines, Nexuses, and Rifts",
+    "category": "lore",
+    "chars": 1227,
+    "preview": "# Ley Lines, Nexuses, and Rifts  **Category:** lore/magic_geography   **Sources:** wikipedia-rifts, rifts-fandom, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Ley lines  Lines of pure magical energy. On Rifts Earth they are often **visible**: crackling blue-white walls or rivers"
+  },
+  {
+    "id": 23,
+    "path": "corpus/lore/northeastern_gazetteer.md",
+    "title": "Northeastern Gazetteer (composite, play-focused)",
+    "category": "lore",
+    "chars": 1600,
+    "preview": "# Northeastern Gazetteer (composite, play-focused)  **Category:** lore/geography   **Canon status:** original synthesis built on public regional facts   **Retrieved:** 2026-08-06  A practical GM gazetteer stitching public North America lore into a **Northeastern theater** usable "
+  },
+  {
+    "id": 24,
+    "path": "corpus/magic/magic_and_psionics.md",
+    "title": "Magic, Techno-Wizardry & Psionics",
+    "category": "magic",
+    "chars": 733,
+    "preview": "# Magic, Techno-Wizardry & Psionics  **Category:** magic   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Magic  Fueled by **PPE**. Stronger near ley lines/nexuses. Traditions: spell casting, summoning/rifting (Shifter), elemental pacts (Warlock), tat"
+  },
+  {
+    "id": 25,
+    "path": "corpus/scenarios/sc_01_literacy_cell.md",
+    "title": "The Last Free Library",
+    "category": "scenarios",
+    "chars": 1419,
+    "preview": "# The Last Free Library  **ID:** sc_01_literacy_cell   **Canon status:** original synthesis (non-canon)   **Author tag:** grok-synthesis   **Region:** Chi-Town 'Burbs   **Tone:** grim intrigue   **Party level feel:** street to mid power (City Rats, Scholars, light mercs)  ## Prem"
+  },
+  {
+    "id": 26,
+    "path": "corpus/scenarios/sc_02_arch_pulse.md",
+    "title": "Eleven Minutes Under the Arch",
+    "category": "scenarios",
+    "chars": 828,
+    "preview": "# Eleven Minutes Under the Arch  **ID:** sc_02_arch_pulse   **Canon status:** original synthesis   **Region:** St. Louis Gateway Rift   **Tone:** weird heist    ## Premise  RCSG sensors predict a stable \"echo window\" \u2014 eleven minutes when the permanent Arch rift synchronizes with"
+  },
+  {
+    "id": 27,
+    "path": "corpus/scenarios/sc_03_madhaven_signal.md",
+    "title": "Stock Ticker of Souls",
+    "category": "scenarios",
+    "chars": 748,
+    "preview": "# Stock Ticker of Souls  **ID:** sc_03_madhaven_signal   **Canon status:** original synthesis   **Region:** Madhaven   **Tone:** horror crawl    ## Premise  Lazlo detects a pre-Rifts financial AI broadcasting from a buried Wall Street node. The AI trades **PPE-signatures** like s"
+  },
+  {
+    "id": 28,
+    "path": "corpus/scenarios/sc_04_lake_erie_ghost.md",
+    "title": "Ghost Freighter on Erie",
+    "category": "scenarios",
+    "chars": 711,
+    "preview": "# Ghost Freighter on Erie  **ID:** sc_04_lake_erie_ghost   **Canon status:** original synthesis   **Region:** Great Lakes / NE frontier   **Tone:** adventure mystery    ## Premise  Northern Gun freighter *Ishpeming Queen* is found adrift, crew missing, cargo hold full of Free Que"
+  },
+  {
+    "id": 29,
+    "path": "corpus/scenarios/sc_05_nexus_auction.md",
+    "title": "Auction at the Newborn Nexus",
+    "category": "scenarios",
+    "chars": 680,
+    "preview": "# Auction at the Newborn Nexus  **ID:** sc_05_nexus_auction   **Canon status:** original synthesis   **Region:** Magic Zone   **Tone:** political powder keg    ## Premise  A wildfire + solstice surge births a new ley nexus in disputed Federation woods. Dweomer envoys, Stormspire "
+  },
+  {
+    "id": 30,
+    "path": "corpus/scenarios/sc_06_dog_boy_conscience.md",
+    "title": "Pack Order Zero",
+    "category": "scenarios",
+    "chars": 608,
+    "preview": "# Pack Order Zero  **ID:** sc_06_dog_boy_conscience   **Canon status:** original synthesis   **Region:** CS frontier / Tolkeen refugee trails   **Tone:** tragic war story    ## Premise  During the Tolkeen war, Dog Boy pack **Harrow** is ordered to track refugee mages \u2014 including "
+  },
+  {
+    "id": 31,
+    "path": "corpus/scenarios/sc_07_quebec_duel.md",
+    "title": "Chrome on the Seaway",
+    "category": "scenarios",
+    "chars": 432,
+    "preview": "# Chrome on the Seaway  **ID:** sc_07_quebec_duel   **Canon status:** original synthesis   **Region:** Free Quebec border / St. Lawrence themes   **Tone:** action honor    ## Premise  A CS propaganda pilot challenges Free Quebec's Captain Mara Voss to a public Glitter Boy duel on"
+  },
+  {
+    "id": 32,
+    "path": "corpus/scenarios/sc_08_shemarrian_false_flag.md",
+    "title": "The Women Who Don't Bleed",
+    "category": "scenarios",
+    "chars": 560,
+    "preview": "# The Women Who Don't Bleed  **ID:** sc_08_shemarrian_false_flag   **Canon status:** original synthesis   **Region:** NE forests   **Tone:** conspiracy mystery    ## Premise  Shemarrian warriors slaughter a D-Bee village and leave Coalition brass. CS denies everything. Cyber-Knig"
+  },
+  {
+    "id": 33,
+    "path": "corpus/scenarios/sc_09_appalachian_line.md",
+    "title": "Blue Wire Ridge",
+    "category": "scenarios",
+    "chars": 841,
+    "preview": "# Blue Wire Ridge  **ID:** sc_09_appalachian_line   **Canon status:** original synthesis   **Region:** Appalachian NE / ley ridge   **Tone:** weird western-meets- Appalachia    ## Premise  A horizontal ley line runs along a ridgeline like a blue power line. Locals call it the Blu"
+  },
+  {
+    "id": 34,
+    "path": "corpus/sources/community_resources.md",
+    "title": "Community & Public Resource Index",
+    "category": "sources",
+    "chars": 1520,
+    "preview": "# Community & Public Resource Index  **Category:** sources/community   **Retrieved:** 2026-08-06   **Note:** Link index only \u2014 do not mirror full copyrighted fan works.  ## Official  - Palladium Books \u2014 https://palladiumbooks.com/ - What is Rifts? \u2014 https://palladiumbooks.com/wha"
+  },
+  {
+    "id": 35,
+    "path": "corpus/sources/fanworks/README.md",
+    "title": "Fanwork cards",
+    "category": "sources",
+    "chars": 102,
+    "preview": "# Fanwork cards  Place attributed, permissioned fanwork index cards here. No wholesale archive dumps. "
+  },
+  {
+    "id": 36,
+    "path": "corpus/technology/mdc_warfare.md",
+    "title": "MDC Warfare & Technology",
+    "category": "technology",
+    "chars": 968,
+    "preview": "# MDC Warfare & Technology  **Category:** technology   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  ## Scale  Rifts combat is tank-scale for \"player-tier\" gear. Personal armor may have tens of MDC; vehicles hundreds+; dragons and AIs thousands. Conventional 21st-cent"
+  },
+  {
+    "id": 37,
+    "path": "corpus/wiki/overview.md",
+    "title": "Rifts\u00ae \u2014 Setting Overview",
+    "category": "wiki",
+    "chars": 2893,
+    "preview": "# Rifts\u00ae \u2014 Setting Overview  **Source tags:** wikipedia-rifts, palladium-what-is-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06   **Category:** wiki/overview  ## One-sentence pitch  Earth after the Golden Age collapses into a magical/technological dark age when **ley lines** ov"
+  }
+]

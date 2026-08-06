@@ -1,0 +1,6407 @@
+{
+  "documents": [
+    {
+      "id": 0,
+      "path": "corpus/characters/notable_figures.md",
+      "title": "Notable Figures (public lore names)",
+      "category": "characters",
+      "chars": 1116,
+      "preview": "# Notable Figures (public lore names)  **Category:** characters/npcs   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  | Name | Role | |------|------| | Emperor Prosek (Karl / family) | CS dictatorship leadership | | Erin Tarn | Famous rogue scholar / cri"
+    },
+    {
+      "id": 1,
+      "path": "corpus/characters/occ_catalog.md",
+      "title": "Occupational & Racial Character Classes (catalog)",
+      "category": "characters",
+      "chars": 1259,
+      "preview": "# Occupational & Racial Character Classes (catalog)  **Category:** characters/classes   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  > Structural catalog for scenario casting \u2014 not full stat blocks (those remain > in commercial books).  ## Men of Arms "
+    },
+    {
+      "id": 2,
+      "path": "corpus/factions/archies_three.md",
+      "title": "A.R.C.H.I.E. Three (Archie)",
+      "category": "factions",
+      "chars": 440,
+      "preview": "# A.R.C.H.I.E. Three (Archie)  **Category:** factions/hidden   **Region tags:** northeast, maryland_themes, deep_state_tech   **Sources:** 1d6chan-rifts   **Retrieved:** 2026-08-06  Pre-Rifts AI with robot factories; subtle world-domination schemes; Shemarrian \"D-Bee\" warrior wom"
+    },
+    {
+      "id": 3,
+      "path": "corpus/factions/black_market.md",
+      "title": "Black Market",
+      "category": "factions",
+      "chars": 415,
+      "preview": "# Black Market  **Category:** factions/criminal   **Region tags:** continent_wide   **Sources:** grok-synthesis (structural), public setting commentary   **Retrieved:** 2026-08-06  Shadow networks for illegal books, magic items, D-Bee smuggling, pre-Rifts tech, and Coalition cont"
+    },
+    {
+      "id": 4,
+      "path": "corpus/factions/coalition_states.md",
+      "title": "Coalition States (CS)",
+      "category": "factions",
+      "chars": 1192,
+      "preview": "# Coalition States (CS)  **Category:** factions/major   **Region tags:** north_america, midwest, northeast_adjacent   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Public summary  The strongest human military power in North America. Capital **Chi-Tow"
+    },
+    {
+      "id": 5,
+      "path": "corpus/factions/cyber_knights.md",
+      "title": "Cyber-Knights",
+      "category": "factions",
+      "chars": 407,
+      "preview": "# Cyber-Knights  **Category:** factions/order   **Region tags:** north_america, frontier   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Psychic warrior-knights: defenders of the weak, psi-swords, cybernetic armor implants. Paladin/Jedi-adjacent. Often "
+    },
+    {
+      "id": 6,
+      "path": "corpus/factions/federation_of_magic.md",
+      "title": "Federation of Magic",
+      "category": "factions",
+      "chars": 793,
+      "preview": "# Federation of Magic  **Category:** factions/major   **Region tags:** magic_zone, ohio_valley, northeast_adjacent   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Loose confederation of magic-using powers in the **Magic Zone** (Kentucky, parts of Ohio, "
+    },
+    {
+      "id": 7,
+      "path": "corpus/factions/free_quebec.md",
+      "title": "Free Quebec",
+      "category": "factions",
+      "chars": 405,
+      "preview": "# Free Quebec  **Category:** factions/major   **Region tags:** northeast, canada   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Former Coalition State; seceded. Famous for massive **Glitter Boy** forces and French cultural flavor. Can be CS rival, cold"
+    },
+    {
+      "id": 8,
+      "path": "corpus/factions/lazlo.md",
+      "title": "Lazlo",
+      "category": "factions",
+      "chars": 559,
+      "preview": "# Lazlo  **Category:** factions/city_state   **Region tags:** northeast, canada, great_lakes   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Built on ruins of **Toronto**. Named for Victor Lazlo (pre-Rifts paranormal scholar). Melting pot of humans, D-B"
+    },
+    {
+      "id": 9,
+      "path": "corpus/factions/northern_gun.md",
+      "title": "Northern Gun / Ishpeming & Manistique",
+      "category": "factions",
+      "chars": 531,
+      "preview": "# Northern Gun / Ishpeming & Manistique  **Category:** factions/mercantile   **Region tags:** great_lakes, michigan   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Industrial weapons superpower of the Upper Peninsula / Michigan corridor. **Northern Gun*"
+    },
+    {
+      "id": 10,
+      "path": "corpus/factions/splugorth_atlantis.md",
+      "title": "Splugorth / Atlantis",
+      "category": "factions",
+      "chars": 532,
+      "preview": "# Splugorth / Atlantis  **Category:** factions/extradimensional   **Region tags:** atlantic, coastal_raids, megaverse   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Atlantis returned after the cataclysm, dominated by **Splugorth** alien intelligences ("
+    },
+    {
+      "id": 11,
+      "path": "corpus/factions/tolkeen.md",
+      "title": "Tolkeen (fallen / wartime)",
+      "category": "factions",
+      "chars": 418,
+      "preview": "# Tolkeen (fallen / wartime)  **Category:** factions/city_state   **Region tags:** minnesota, upper_midwest   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Magic-accepting kingdom near old Minneapolis region. Major war with Coalition (~109 P.A.) ends in"
+    },
+    {
+      "id": 12,
+      "path": "corpus/factions/vampire_kingdoms.md",
+      "title": "Vampire Kingdoms",
+      "category": "factions",
+      "chars": 376,
+      "preview": "# Vampire Kingdoms  **Category:** factions/supernatural   **Region tags:** mexico, southwest   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  Mexico largely dominated by vampire intelligences and kingdoms; humans as food/vassals. Rio Grande as a relative barrier theme "
+    },
+    {
+      "id": 13,
+      "path": "corpus/locations/chi_town_burbs.md",
+      "title": "Chi-Town and the 'Burbs",
+      "category": "locations",
+      "chars": 744,
+      "preview": "# Chi-Town and the 'Burbs  **Category:** locations/north_america   **Region:** midwest / northeastern theater   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Chi-Town  Massive fortress-arcology capital of the Coalition. Safe, stratified, and propagan"
+    },
+    {
+      "id": 14,
+      "path": "corpus/locations/dinosaur_swamp.md",
+      "title": "Dinosaur Swamp (southeast expansion)",
+      "category": "locations",
+      "chars": 378,
+      "preview": "# Dinosaur Swamp (southeast expansion)  **Category:** locations/southeast   **Sources:** wikipedia-rifts (book list / setting)   **Retrieved:** 2026-08-06  Southeast wilds overrun by dinosaurs and dimensional ecology. Use when NE campaigns travel south along the coast or chase a "
+    },
+    {
+      "id": 15,
+      "path": "corpus/locations/lazlo_city.md",
+      "title": "Lazlo (city)",
+      "category": "locations",
+      "chars": 473,
+      "preview": "# Lazlo (city)  **Category:** locations/northeast   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  Scholarly, multi-species city-state on Toronto's bones. Libraries, TW labs, diplomatic headaches with CS and Free Quebec.  ## Scenario seeds (original)  1. Debate council"
+    },
+    {
+      "id": 16,
+      "path": "corpus/locations/madhaven.md",
+      "title": "Madhaven (Manhattan ruins)",
+      "category": "locations",
+      "chars": 536,
+      "preview": "# Madhaven (Manhattan ruins)  **Category:** locations/northeast   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Manhattan slammed into the coast as a peninsula of haunted ruins. Madness, mutants, spirits \u2014 most people avoid it. Perfect megadungeon / hor"
+    },
+    {
+      "id": 17,
+      "path": "corpus/locations/magic_zone.md",
+      "title": "The Magic Zone",
+      "category": "locations",
+      "chars": 660,
+      "preview": "# The Magic Zone  **Category:** locations/north_america   **Region:** ohio_valley / kentucky / multi-state   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  Ley-line saturated region east of the Mississippi (broadly Ohio Valley). Home to Federation of Mag"
+    },
+    {
+      "id": 18,
+      "path": "corpus/locations/northern_frontier_ne.md",
+      "title": "Northeastern Wilds (composite)",
+      "category": "locations",
+      "chars": 694,
+      "preview": "# Northeastern Wilds (composite)  **Category:** locations/northeast   **Sources:** grok-synthesis   **Retrieved:** 2026-08-06  Composite play region for campaigns linking Free Quebec, Lazlo, Iron Heart, Great Lakes shipping, Tundra Ranger trails, and coastal Splugorth raids.  Inc"
+    },
+    {
+      "id": 19,
+      "path": "corpus/locations/st_louis_gateway.md",
+      "title": "St. Louis Gateway Rift",
+      "category": "locations",
+      "chars": 502,
+      "preview": "# St. Louis Gateway Rift  **Category:** locations/north_america   **Sources:** 1d6chan-rifts   **Retrieved:** 2026-08-06  Permanent rift associated with the Gateway Arch region. Coalition fortifies and studies it. The rest of old St. Louis is ruin and wild magic.  ## Scenario see"
+    },
+    {
+      "id": 20,
+      "path": "corpus/lore/calendar_pa.md",
+      "title": "Post-Apocalypse (P.A.) Calendar",
+      "category": "lore",
+      "chars": 678,
+      "preview": "# Post-Apocalypse (P.A.) Calendar  **Category:** lore/timeline   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  The **P.A.** calendar is commonly tied to the founding of the **Coalition States** (often cited near 2286 CE). Many published adventures center around **~101"
+    },
+    {
+      "id": 21,
+      "path": "corpus/lore/great_cataclysm.md",
+      "title": "The Great Cataclysm",
+      "category": "lore",
+      "chars": 946,
+      "preview": "# The Great Cataclysm  **Category:** lore/history   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Summary  At the height of human technological and social achievement, a cascade of natural disasters (storms, quakes, tsunamis, volcanoes) kills million"
+    },
+    {
+      "id": 22,
+      "path": "corpus/lore/ley_lines_and_rifts.md",
+      "title": "Ley Lines, Nexuses, and Rifts",
+      "category": "lore",
+      "chars": 1227,
+      "preview": "# Ley Lines, Nexuses, and Rifts  **Category:** lore/magic_geography   **Sources:** wikipedia-rifts, rifts-fandom, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Ley lines  Lines of pure magical energy. On Rifts Earth they are often **visible**: crackling blue-white walls or rivers"
+    },
+    {
+      "id": 23,
+      "path": "corpus/lore/northeastern_gazetteer.md",
+      "title": "Northeastern Gazetteer (composite, play-focused)",
+      "category": "lore",
+      "chars": 1600,
+      "preview": "# Northeastern Gazetteer (composite, play-focused)  **Category:** lore/geography   **Canon status:** original synthesis built on public regional facts   **Retrieved:** 2026-08-06  A practical GM gazetteer stitching public North America lore into a **Northeastern theater** usable "
+    },
+    {
+      "id": 24,
+      "path": "corpus/magic/magic_and_psionics.md",
+      "title": "Magic, Techno-Wizardry & Psionics",
+      "category": "magic",
+      "chars": 733,
+      "preview": "# Magic, Techno-Wizardry & Psionics  **Category:** magic   **Sources:** wikipedia-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06  ## Magic  Fueled by **PPE**. Stronger near ley lines/nexuses. Traditions: spell casting, summoning/rifting (Shifter), elemental pacts (Warlock), tat"
+    },
+    {
+      "id": 25,
+      "path": "corpus/scenarios/sc_01_literacy_cell.md",
+      "title": "The Last Free Library",
+      "category": "scenarios",
+      "chars": 1419,
+      "preview": "# The Last Free Library  **ID:** sc_01_literacy_cell   **Canon status:** original synthesis (non-canon)   **Author tag:** grok-synthesis   **Region:** Chi-Town 'Burbs   **Tone:** grim intrigue   **Party level feel:** street to mid power (City Rats, Scholars, light mercs)  ## Prem"
+    },
+    {
+      "id": 26,
+      "path": "corpus/scenarios/sc_02_arch_pulse.md",
+      "title": "Eleven Minutes Under the Arch",
+      "category": "scenarios",
+      "chars": 828,
+      "preview": "# Eleven Minutes Under the Arch  **ID:** sc_02_arch_pulse   **Canon status:** original synthesis   **Region:** St. Louis Gateway Rift   **Tone:** weird heist    ## Premise  RCSG sensors predict a stable \"echo window\" \u2014 eleven minutes when the permanent Arch rift synchronizes with"
+    },
+    {
+      "id": 27,
+      "path": "corpus/scenarios/sc_03_madhaven_signal.md",
+      "title": "Stock Ticker of Souls",
+      "category": "scenarios",
+      "chars": 748,
+      "preview": "# Stock Ticker of Souls  **ID:** sc_03_madhaven_signal   **Canon status:** original synthesis   **Region:** Madhaven   **Tone:** horror crawl    ## Premise  Lazlo detects a pre-Rifts financial AI broadcasting from a buried Wall Street node. The AI trades **PPE-signatures** like s"
+    },
+    {
+      "id": 28,
+      "path": "corpus/scenarios/sc_04_lake_erie_ghost.md",
+      "title": "Ghost Freighter on Erie",
+      "category": "scenarios",
+      "chars": 711,
+      "preview": "# Ghost Freighter on Erie  **ID:** sc_04_lake_erie_ghost   **Canon status:** original synthesis   **Region:** Great Lakes / NE frontier   **Tone:** adventure mystery    ## Premise  Northern Gun freighter *Ishpeming Queen* is found adrift, crew missing, cargo hold full of Free Que"
+    },
+    {
+      "id": 29,
+      "path": "corpus/scenarios/sc_05_nexus_auction.md",
+      "title": "Auction at the Newborn Nexus",
+      "category": "scenarios",
+      "chars": 680,
+      "preview": "# Auction at the Newborn Nexus  **ID:** sc_05_nexus_auction   **Canon status:** original synthesis   **Region:** Magic Zone   **Tone:** political powder keg    ## Premise  A wildfire + solstice surge births a new ley nexus in disputed Federation woods. Dweomer envoys, Stormspire "
+    },
+    {
+      "id": 30,
+      "path": "corpus/scenarios/sc_06_dog_boy_conscience.md",
+      "title": "Pack Order Zero",
+      "category": "scenarios",
+      "chars": 608,
+      "preview": "# Pack Order Zero  **ID:** sc_06_dog_boy_conscience   **Canon status:** original synthesis   **Region:** CS frontier / Tolkeen refugee trails   **Tone:** tragic war story    ## Premise  During the Tolkeen war, Dog Boy pack **Harrow** is ordered to track refugee mages \u2014 including "
+    },
+    {
+      "id": 31,
+      "path": "corpus/scenarios/sc_07_quebec_duel.md",
+      "title": "Chrome on the Seaway",
+      "category": "scenarios",
+      "chars": 432,
+      "preview": "# Chrome on the Seaway  **ID:** sc_07_quebec_duel   **Canon status:** original synthesis   **Region:** Free Quebec border / St. Lawrence themes   **Tone:** action honor    ## Premise  A CS propaganda pilot challenges Free Quebec's Captain Mara Voss to a public Glitter Boy duel on"
+    },
+    {
+      "id": 32,
+      "path": "corpus/scenarios/sc_08_shemarrian_false_flag.md",
+      "title": "The Women Who Don't Bleed",
+      "category": "scenarios",
+      "chars": 560,
+      "preview": "# The Women Who Don't Bleed  **ID:** sc_08_shemarrian_false_flag   **Canon status:** original synthesis   **Region:** NE forests   **Tone:** conspiracy mystery    ## Premise  Shemarrian warriors slaughter a D-Bee village and leave Coalition brass. CS denies everything. Cyber-Knig"
+    },
+    {
+      "id": 33,
+      "path": "corpus/scenarios/sc_09_appalachian_line.md",
+      "title": "Blue Wire Ridge",
+      "category": "scenarios",
+      "chars": 841,
+      "preview": "# Blue Wire Ridge  **ID:** sc_09_appalachian_line   **Canon status:** original synthesis   **Region:** Appalachian NE / ley ridge   **Tone:** weird western-meets- Appalachia    ## Premise  A horizontal ley line runs along a ridgeline like a blue power line. Locals call it the Blu"
+    },
+    {
+      "id": 34,
+      "path": "corpus/sources/community_resources.md",
+      "title": "Community & Public Resource Index",
+      "category": "sources",
+      "chars": 1520,
+      "preview": "# Community & Public Resource Index  **Category:** sources/community   **Retrieved:** 2026-08-06   **Note:** Link index only \u2014 do not mirror full copyrighted fan works.  ## Official  - Palladium Books \u2014 https://palladiumbooks.com/ - What is Rifts? \u2014 https://palladiumbooks.com/wha"
+    },
+    {
+      "id": 35,
+      "path": "corpus/sources/fanworks/README.md",
+      "title": "Fanwork cards",
+      "category": "sources",
+      "chars": 102,
+      "preview": "# Fanwork cards  Place attributed, permissioned fanwork index cards here. No wholesale archive dumps. "
+    },
+    {
+      "id": 36,
+      "path": "corpus/technology/mdc_warfare.md",
+      "title": "MDC Warfare & Technology",
+      "category": "technology",
+      "chars": 968,
+      "preview": "# MDC Warfare & Technology  **Category:** technology   **Sources:** wikipedia-rifts   **Retrieved:** 2026-08-06  ## Scale  Rifts combat is tank-scale for \"player-tier\" gear. Personal armor may have tens of MDC; vehicles hundreds+; dragons and AIs thousands. Conventional 21st-cent"
+    },
+    {
+      "id": 37,
+      "path": "corpus/wiki/overview.md",
+      "title": "Rifts\u00ae \u2014 Setting Overview",
+      "category": "wiki",
+      "chars": 2893,
+      "preview": "# Rifts\u00ae \u2014 Setting Overview  **Source tags:** wikipedia-rifts, palladium-what-is-rifts, 1d6chan-rifts   **Retrieved:** 2026-08-06   **Category:** wiki/overview  ## One-sentence pitch  Earth after the Golden Age collapses into a magical/technological dark age when **ley lines** ov"
+    }
+  ],
+  "inverted": {
+    "'borg": [
+      36
+    ],
+    "'burb": [
+      3
+    ],
+    "'burbs": [
+      0,
+      13,
+      23,
+      25,
+      37
+    ],
+    "100": [
+      37
+    ],
+    "101": [
+      20
+    ],
+    "109": [
+      11,
+      20
+    ],
+    "1d6chan": [
+      0,
+      1,
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      17,
+      19,
+      21,
+      22,
+      24,
+      34,
+      37
+    ],
+    "2005": [
+      34
+    ],
+    "2026": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      34,
+      36,
+      37
+    ],
+    "20th": [
+      27
+    ],
+    "21st": [
+      36
+    ],
+    "2286": [
+      20,
+      37
+    ],
+    "about": [
+      36
+    ],
+    "accepting": [
+      11
+    ],
+    "access": [
+      27
+    ],
+    "accidental": [
+      22
+    ],
+    "achievement": [
+      21
+    ],
+    "action": [
+      28,
+      31
+    ],
+    "actually": [
+      33
+    ],
+    "add": [
+      34
+    ],
+    "adjacent": [
+      4,
+      5,
+      6,
+      9,
+      32,
+      37
+    ],
+    "adrift": [
+      28
+    ],
+    "adventure": [
+      28,
+      37
+    ],
+    "adventurers": [
+      1,
+      9
+    ],
+    "adventures": [
+      20
+    ],
+    "aesthetic": [
+      4
+    ],
+    "africa": [
+      10
+    ],
+    "after": [
+      10,
+      17,
+      37
+    ],
+    "aftermath": [
+      11,
+      20
+    ],
+    "age": [
+      14,
+      21,
+      26,
+      37
+    ],
+    "agents": [
+      26
+    ],
+    "agriculture": [
+      4
+    ],
+    "ais": [
+      21,
+      36
+    ],
+    "alien": [
+      10,
+      21,
+      37
+    ],
+    "aliens": [
+      37
+    ],
+    "alignment": [
+      37
+    ],
+    "alignments": [
+      22
+    ],
+    "alistair": [
+      0
+    ],
+    "all": [
+      26
+    ],
+    "alley": [
+      25
+    ],
+    "ally": [
+      4,
+      7,
+      27
+    ],
+    "along": [
+      14,
+      33
+    ],
+    "already": [
+      29
+    ],
+    "also": [
+      37
+    ],
+    "america": [
+      4,
+      5,
+      13,
+      17,
+      19,
+      22,
+      23
+    ],
+    "americas": [
+      10
+    ],
+    "anchor": [
+      27
+    ],
+    "ancient": [
+      0
+    ],
+    "and": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      11,
+      12,
+      13,
+      14,
+      15,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      26,
+      28,
+      29,
+      32,
+      36,
+      37
+    ],
+    "anomalies": [
+      26
+    ],
+    "anomaly": [
+      22
+    ],
+    "antagonist": [
+      4
+    ],
+    "anti": [
+      4
+    ],
+    "antiques": [
+      36
+    ],
+    "anything": [
+      26
+    ],
+    "anywhere": [
+      23
+    ],
+    "apcs": [
+      36
+    ],
+    "apocalypse": [
+      20,
+      37
+    ],
+    "apocalyptic": [
+      37
+    ],
+    "appalachia": [
+      33
+    ],
+    "appalachian": [
+      18,
+      33
+    ],
+    "appalachians": [
+      23
+    ],
+    "appears": [
+      18
+    ],
+    "applicants": [
+      13
+    ],
+    "arch": [
+      19,
+      22,
+      26,
+      37
+    ],
+    "archie": [
+      2,
+      32,
+      33
+    ],
+    "archie's": [
+      0
+    ],
+    "archive": [
+      35
+    ],
+    "archives": [
+      34
+    ],
+    "arcology": [
+      4,
+      13
+    ],
+    "are": [
+      4,
+      17,
+      22,
+      25,
+      28,
+      29,
+      31,
+      36,
+      37
+    ],
+    "arkansas": [
+      4
+    ],
+    "armor": [
+      1,
+      4,
+      5,
+      21,
+      36,
+      37
+    ],
+    "arms": [
+      1,
+      6,
+      29
+    ],
+    "army": [
+      2
+    ],
+    "around": [
+      20,
+      37
+    ],
+    "arrive": [
+      29
+    ],
+    "asks": [
+      26
+    ],
+    "associated": [
+      4,
+      8,
+      19,
+      22
+    ],
+    "asylum": [
+      15
+    ],
+    "atlantic": [
+      10
+    ],
+    "atlantis": [
+      0,
+      10,
+      21,
+      37
+    ],
+    "atlas": [
+      25
+    ],
+    "attracts": [
+      33
+    ],
+    "attributed": [
+      35
+    ],
+    "attribution": [
+      34
+    ],
+    "auction": [
+      28,
+      29
+    ],
+    "augmentation": [
+      36
+    ],
+    "augmented": [
+      1
+    ],
+    "author": [
+      25,
+      34
+    ],
+    "auxiliaries": [
+      30
+    ],
+    "avatar": [
+      27
+    ],
+    "avoid": [
+      16,
+      23
+    ],
+    "back": [
+      28
+    ],
+    "bargain": [
+      27
+    ],
+    "barrier": [
+      12
+    ],
+    "base": [
+      37
+    ],
+    "baseline": [
+      1
+    ],
+    "bay": [
+      33
+    ],
+    "bazaar": [
+      18
+    ],
+    "beam": [
+      36
+    ],
+    "become": [
+      21,
+      25
+    ],
+    "bee": [
+      2,
+      3,
+      13,
+      18,
+      23,
+      32,
+      37
+    ],
+    "bees": [
+      4,
+      8,
+      13
+    ],
+    "begins": [
+      30
+    ],
+    "being": [
+      37
+    ],
+    "belt": [
+      23
+    ],
+    "bermuda": [
+      22
+    ],
+    "best": [
+      29
+    ],
+    "bidding": [
+      29
+    ],
+    "biform": [
+      28
+    ],
+    "bio": [
+      10,
+      24
+    ],
+    "births": [
+      29
+    ],
+    "black": [
+      0,
+      3,
+      4,
+      6,
+      13,
+      18,
+      23,
+      25,
+      28,
+      37
+    ],
+    "blades": [
+      36
+    ],
+    "blazing": [
+      21
+    ],
+    "bleed": [
+      32
+    ],
+    "bleeds": [
+      26
+    ],
+    "blend": [
+      37
+    ],
+    "block": [
+      21
+    ],
+    "blocks": [
+      1
+    ],
+    "blood": [
+      12,
+      32
+    ],
+    "blue": [
+      22,
+      33
+    ],
+    "boarding": [
+      28
+    ],
+    "body": [
+      1
+    ],
+    "bond": [
+      29
+    ],
+    "bones": [
+      15
+    ],
+    "book": [
+      13,
+      14,
+      23,
+      25
+    ],
+    "books": [
+      0,
+      1,
+      3,
+      25,
+      34
+    ],
+    "boom": [
+      1,
+      33
+    ],
+    "border": [
+      7,
+      12,
+      31
+    ],
+    "borg": [
+      1,
+      36
+    ],
+    "both": [
+      24,
+      25,
+      30,
+      37
+    ],
+    "bounty": [
+      25
+    ],
+    "boy": [
+      0,
+      1,
+      4,
+      7,
+      23,
+      25,
+      28,
+      30,
+      31,
+      33,
+      37
+    ],
+    "boys": [
+      4,
+      24,
+      25
+    ],
+    "bradford": [
+      0
+    ],
+    "brain": [
+      1
+    ],
+    "branching": [
+      30
+    ],
+    "brass": [
+      0,
+      6,
+      32
+    ],
+    "breakaway": [
+      37
+    ],
+    "breaker": [
+      28
+    ],
+    "broadcasting": [
+      27
+    ],
+    "broadly": [
+      17
+    ],
+    "brodkil": [
+      17,
+      31
+    ],
+    "broken": [
+      1
+    ],
+    "broker": [
+      3
+    ],
+    "brokers": [
+      27
+    ],
+    "brother": [
+      0
+    ],
+    "build": [
+      1
+    ],
+    "built": [
+      8,
+      23
+    ],
+    "bulk": [
+      34
+    ],
+    "bunker": [
+      21
+    ],
+    "buried": [
+      27
+    ],
+    "burn": [
+      25
+    ],
+    "burned": [
+      15
+    ],
+    "burning": [
+      25
+    ],
+    "burster": [
+      1
+    ],
+    "but": [
+      33
+    ],
+    "caches": [
+      21
+    ],
+    "cairn": [
+      23
+    ],
+    "calendar": [
+      20,
+      37
+    ],
+    "call": [
+      33
+    ],
+    "calls": [
+      37
+    ],
+    "camouflage": [
+      23
+    ],
+    "campaign": [
+      23,
+      25,
+      27
+    ],
+    "campaigns": [
+      14,
+      16,
+      18
+    ],
+    "camps": [
+      13
+    ],
+    "can": [
+      7,
+      22,
+      25,
+      32,
+      36
+    ],
+    "canada": [
+      4,
+      7,
+      8
+    ],
+    "canon": [
+      0,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "canyon": [
+      27
+    ],
+    "capacity": [
+      37
+    ],
+    "capital": [
+      4,
+      13
+    ],
+    "captain": [
+      0,
+      31
+    ],
+    "car": [
+      23
+    ],
+    "caravan": [
+      13
+    ],
+    "card": [
+      34
+    ],
+    "cards": [
+      35
+    ],
+    "cargo": [
+      28
+    ],
+    "cascade": [
+      21,
+      37
+    ],
+    "cast": [
+      22
+    ],
+    "casting": [
+      1,
+      24
+    ],
+    "cataclysm": [
+      10,
+      21,
+      26,
+      37
+    ],
+    "catalog": [
+      1
+    ],
+    "category": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      34,
+      36,
+      37
+    ],
+    "ccg": [
+      34
+    ],
+    "cell": [
+      13,
+      25
+    ],
+    "center": [
+      20
+    ],
+    "centuries": [
+      37
+    ],
+    "century": [
+      27,
+      36
+    ],
+    "challenges": [
+      31
+    ],
+    "chaos": [
+      15,
+      21,
+      37
+    ],
+    "chapter": [
+      25
+    ],
+    "character": [
+      1
+    ],
+    "characters": [
+      0,
+      1
+    ],
+    "chase": [
+      14,
+      28
+    ],
+    "chemical": [
+      1
+    ],
+    "chi": [
+      4,
+      13,
+      23,
+      25,
+      37
+    ],
+    "chicago": [
+      4
+    ],
+    "child": [
+      13
+    ],
+    "children": [
+      30
+    ],
+    "choice": [
+      1,
+      15
+    ],
+    "choices": [
+      27,
+      36
+    ],
+    "choose": [
+      25
+    ],
+    "chrome": [
+      1,
+      31
+    ],
+    "cinder": [
+      33
+    ],
+    "circle": [
+      29
+    ],
+    "circuit": [
+      0
+    ],
+    "circulating": [
+      25
+    ],
+    "cited": [
+      20
+    ],
+    "cities": [
+      6,
+      17,
+      21,
+      37
+    ],
+    "citizens": [
+      13
+    ],
+    "city": [
+      0,
+      1,
+      6,
+      8,
+      11,
+      15,
+      21,
+      25,
+      37
+    ],
+    "civil": [
+      4,
+      6
+    ],
+    "civilizations": [
+      8,
+      37
+    ],
+    "civilized": [
+      6
+    ],
+    "claim": [
+      17
+    ],
+    "claims": [
+      4,
+      28
+    ],
+    "class": [
+      1
+    ],
+    "classes": [
+      1
+    ],
+    "classic": [
+      20,
+      22,
+      37
+    ],
+    "clean": [
+      31
+    ],
+    "clear": [
+      21
+    ],
+    "clearly": [
+      8
+    ],
+    "clever": [
+      33
+    ],
+    "climax": [
+      27
+    ],
+    "clock": [
+      29
+    ],
+    "close": [
+      13
+    ],
+    "closing": [
+      13
+    ],
+    "coalition": [
+      1,
+      3,
+      4,
+      7,
+      9,
+      11,
+      13,
+      19,
+      20,
+      22,
+      25,
+      32,
+      37
+    ],
+    "coast": [
+      14,
+      16
+    ],
+    "coastal": [
+      10,
+      18
+    ],
+    "coasts": [
+      21
+    ],
+    "cold": [
+      7
+    ],
+    "collapse": [
+      21,
+      37
+    ],
+    "collapses": [
+      26,
+      37
+    ],
+    "collateral": [
+      36
+    ],
+    "collectible": [
+      34
+    ],
+    "com": [
+      34
+    ],
+    "combat": [
+      36,
+      37
+    ],
+    "comes": [
+      19,
+      26
+    ],
+    "commentary": [
+      0,
+      2,
+      3,
+      6
+    ],
+    "commercial": [
+      1
+    ],
+    "commercially": [
+      9
+    ],
+    "common": [
+      17,
+      36
+    ],
+    "commonly": [
+      20
+    ],
+    "communities": [
+      13,
+      17
+    ],
+    "community": [
+      34
+    ],
+    "company": [
+      33
+    ],
+    "compass": [
+      5
+    ],
+    "composite": [
+      18,
+      23
+    ],
+    "conduits": [
+      21
+    ],
+    "confederation": [
+      6
+    ],
+    "confirm": [
+      34
+    ],
+    "conscience": [
+      30
+    ],
+    "conscious": [
+      26
+    ],
+    "consequences": [
+      21,
+      37
+    ],
+    "consorting": [
+      6
+    ],
+    "conspiracy": [
+      32
+    ],
+    "constant": [
+      17
+    ],
+    "contacts": [
+      32
+    ],
+    "contest": [
+      29
+    ],
+    "continent": [
+      3,
+      9
+    ],
+    "contraband": [
+      3
+    ],
+    "control": [
+      4,
+      22
+    ],
+    "controlled": [
+      22
+    ],
+    "conventional": [
+      36
+    ],
+    "conversion": [
+      1
+    ],
+    "convoy": [
+      9,
+      17,
+      18
+    ],
+    "copyrighted": [
+      34
+    ],
+    "core": [
+      4,
+      26,
+      34,
+      37
+    ],
+    "corporate": [
+      9
+    ],
+    "corpus": [
+      34
+    ],
+    "corridor": [
+      9,
+      37
+    ],
+    "corridors": [
+      18
+    ],
+    "cosmic": [
+      10
+    ],
+    "council": [
+      15
+    ],
+    "councilor": [
+      8
+    ],
+    "crackling": [
+      22
+    ],
+    "cradle": [
+      8
+    ],
+    "crates": [
+      25,
+      28
+    ],
+    "crawl": [
+      27
+    ],
+    "crazy": [
+      1,
+      36
+    ],
+    "crew": [
+      28
+    ],
+    "crime": [
+      11
+    ],
+    "crimes": [
+      20
+    ],
+    "criminal": [
+      3
+    ],
+    "criminals": [
+      15
+    ],
+    "crises": [
+      5
+    ],
+    "crisis": [
+      1,
+      11,
+      29
+    ],
+    "critic": [
+      0
+    ],
+    "cross": [
+      3,
+      22
+    ],
+    "crystal": [
+      25
+    ],
+    "cult": [
+      6,
+      12,
+      19,
+      26
+    ],
+    "cultists": [
+      29
+    ],
+    "cultural": [
+      7
+    ],
+    "cyber": [
+      1,
+      5,
+      23,
+      29,
+      30,
+      32
+    ],
+    "cybernetic": [
+      5
+    ],
+    "cyberpunk": [
+      37
+    ],
+    "cyborg": [
+      1
+    ],
+    "d'norr": [
+      0
+    ],
+    "damage": [
+      36,
+      37
+    ],
+    "dangerous": [
+      23
+    ],
+    "dangerously": [
+      13
+    ],
+    "dark": [
+      0,
+      37
+    ],
+    "darker": [
+      6
+    ],
+    "day": [
+      21
+    ],
+    "days": [
+      15,
+      23
+    ],
+    "dead": [
+      4,
+      25
+    ],
+    "dealers": [
+      29
+    ],
+    "death": [
+      21,
+      30,
+      36,
+      37
+    ],
+    "debate": [
+      15
+    ],
+    "deep": [
+      2
+    ],
+    "deep's": [
+      28
+    ],
+    "defaults": [
+      37
+    ],
+    "defect": [
+      30
+    ],
+    "defenders": [
+      5
+    ],
+    "defense": [
+      12
+    ],
+    "define": [
+      11
+    ],
+    "deliberate": [
+      22
+    ],
+    "delve": [
+      23
+    ],
+    "demon": [
+      6,
+      29
+    ],
+    "demonic": [
+      6,
+      20,
+      21
+    ],
+    "demons": [
+      37
+    ],
+    "denies": [
+      32
+    ],
+    "dens": [
+      13
+    ],
+    "depending": [
+      7
+    ],
+    "deserve": [
+      29
+    ],
+    "design": [
+      37
+    ],
+    "desmond": [
+      0
+    ],
+    "destruction": [
+      11
+    ],
+    "detects": [
+      27
+    ],
+    "detonate": [
+      37
+    ],
+    "device": [
+      36
+    ],
+    "dictatorship": [
+      0
+    ],
+    "die": [
+      21
+    ],
+    "dies": [
+      25
+    ],
+    "dig": [
+      21
+    ],
+    "digital": [
+      34
+    ],
+    "dimension": [
+      17
+    ],
+    "dimensional": [
+      1,
+      10,
+      14,
+      22,
+      37
+    ],
+    "dimensions": [
+      22
+    ],
+    "dinosaur": [
+      14,
+      32,
+      37
+    ],
+    "dinosaurs": [
+      14
+    ],
+    "diplomacy": [
+      33
+    ],
+    "diplomatic": [
+      15
+    ],
+    "disasters": [
+      21,
+      37
+    ],
+    "discussion": [
+      34
+    ],
+    "disobey": [
+      30
+    ],
+    "disputed": [
+      29
+    ],
+    "doc": [
+      1
+    ],
+    "doctor": [
+      0
+    ],
+    "doctrines": [
+      4
+    ],
+    "dog": [
+      0,
+      1,
+      4,
+      24,
+      25,
+      30
+    ],
+    "dominated": [
+      10,
+      12
+    ],
+    "domination": [
+      2
+    ],
+    "don't": [
+      19,
+      32,
+      34
+    ],
+    "doors": [
+      21
+    ],
+    "doorway": [
+      33
+    ],
+    "dorado": [
+      4
+    ],
+    "double": [
+      3
+    ],
+    "down": [
+      27
+    ],
+    "download": [
+      34
+    ],
+    "dragon": [
+      0,
+      1,
+      8,
+      15
+    ],
+    "dragons": [
+      36
+    ],
+    "draw": [
+      22,
+      33
+    ],
+    "dreams": [
+      28
+    ],
+    "driver": [
+      23
+    ],
+    "drones": [
+      26
+    ],
+    "drop": [
+      25
+    ],
+    "drought": [
+      24
+    ],
+    "duel": [
+      5,
+      31
+    ],
+    "duelist": [
+      1
+    ],
+    "dump": [
+      37
+    ],
+    "dumps": [
+      35
+    ],
+    "dungeon": [
+      1
+    ],
+    "dunscon": [
+      0,
+      6
+    ],
+    "durability": [
+      36
+    ],
+    "during": [
+      13,
+      18,
+      19,
+      29,
+      30,
+      33
+    ],
+    "dweomer": [
+      6,
+      29
+    ],
+    "early": [
+      20
+    ],
+    "earth": [
+      20,
+      21,
+      22,
+      26,
+      37
+    ],
+    "east": [
+      16,
+      17,
+      23,
+      37
+    ],
+    "eastern": [
+      37
+    ],
+    "easy": [
+      23
+    ],
+    "echo": [
+      26
+    ],
+    "echoes": [
+      27
+    ],
+    "eclipse": [
+      19
+    ],
+    "eclipses": [
+      22
+    ],
+    "ecology": [
+      14
+    ],
+    "edge": [
+      23
+    ],
+    "effect": [
+      18
+    ],
+    "effectively": [
+      22
+    ],
+    "either": [
+      25
+    ],
+    "elemental": [
+      1,
+      24
+    ],
+    "eleven": [
+      26
+    ],
+    "emperor": [
+      0
+    ],
+    "employer": [
+      4
+    ],
+    "encounter": [
+      23
+    ],
+    "encyclopedic": [
+      34
+    ],
+    "ends": [
+      11
+    ],
+    "enemy": [
+      6
+    ],
+    "energy": [
+      22,
+      36,
+      37
+    ],
+    "england": [
+      23
+    ],
+    "enough": [
+      37
+    ],
+    "enter": [
+      23
+    ],
+    "entire": [
+      37
+    ],
+    "entities": [
+      21,
+      33
+    ],
+    "envoys": [
+      29
+    ],
+    "ephemeral": [
+      34
+    ],
+    "equinoxes": [
+      22
+    ],
+    "era": [
+      7,
+      20,
+      37
+    ],
+    "erie": [
+      18,
+      28
+    ],
+    "erin": [
+      0,
+      8,
+      20,
+      25
+    ],
+    "escort": [
+      1,
+      5,
+      9
+    ],
+    "especially": [
+      22
+    ],
+    "etc": [
+      4,
+      6,
+      10,
+      37
+    ],
+    "europe": [
+      10
+    ],
+    "event": [
+      19,
+      22,
+      26
+    ],
+    "every": [
+      3,
+      25,
+      27,
+      33,
+      37
+    ],
+    "everything": [
+      28,
+      32
+    ],
+    "evil": [
+      27
+    ],
+    "examples": [
+      1
+    ],
+    "excerpt": [
+      34
+    ],
+    "exist": [
+      19
+    ],
+    "existential": [
+      4
+    ],
+    "exists": [
+      23
+    ],
+    "expanding": [
+      37
+    ],
+    "expansion": [
+      4,
+      12,
+      14,
+      20,
+      37
+    ],
+    "expedition": [
+      16
+    ],
+    "expert": [
+      0
+    ],
+    "explosives": [
+      9
+    ],
+    "expose": [
+      31
+    ],
+    "extradimensional": [
+      10
+    ],
+    "faction": [
+      37
+    ],
+    "factions": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      17,
+      26,
+      28,
+      37
+    ],
+    "factories": [
+      2
+    ],
+    "facts": [
+      23
+    ],
+    "fair": [
+      23,
+      34
+    ],
+    "fake": [
+      30
+    ],
+    "fallen": [
+      11
+    ],
+    "fallout": [
+      11
+    ],
+    "false": [
+      2,
+      32
+    ],
+    "family": [
+      0,
+      1
+    ],
+    "famous": [
+      0,
+      7,
+      22
+    ],
+    "fan": [
+      34
+    ],
+    "fandom": [
+      22,
+      34
+    ],
+    "fanfiction": [
+      34
+    ],
+    "fantasy": [
+      37
+    ],
+    "fanwork": [
+      35
+    ],
+    "fanworks": [
+      34
+    ],
+    "farm": [
+      27
+    ],
+    "fascist": [
+      4
+    ],
+    "fascists": [
+      37
+    ],
+    "favors": [
+      25
+    ],
+    "fear": [
+      25
+    ],
+    "fears": [
+      24
+    ],
+    "federation": [
+      0,
+      6,
+      17,
+      23,
+      26,
+      29,
+      37
+    ],
+    "feel": [
+      20,
+      25
+    ],
+    "fence": [
+      0,
+      3,
+      25
+    ],
+    "few": [
+      8,
+      34
+    ],
+    "fiction": [
+      34
+    ],
+    "field": [
+      24
+    ],
+    "fighters": [
+      1
+    ],
+    "figures": [
+      0
+    ],
+    "fill": [
+      33
+    ],
+    "finale": [
+      33
+    ],
+    "financial": [
+      27
+    ],
+    "finish": [
+      26
+    ],
+    "fire": [
+      17,
+      26
+    ],
+    "firebombed": [
+      13
+    ],
+    "firefight": [
+      36
+    ],
+    "firepower": [
+      37
+    ],
+    "first": [
+      4,
+      33
+    ],
+    "fix": [
+      33
+    ],
+    "fixer": [
+      1
+    ],
+    "flag": [
+      2,
+      32
+    ],
+    "flaming": [
+      24
+    ],
+    "flavor": [
+      7,
+      20
+    ],
+    "fleeing": [
+      28
+    ],
+    "flies": [
+      25
+    ],
+    "flight": [
+      36
+    ],
+    "floating": [
+      18
+    ],
+    "flooded": [
+      27
+    ],
+    "focus": [
+      37
+    ],
+    "focused": [
+      23
+    ],
+    "fog": [
+      28
+    ],
+    "food": [
+      12
+    ],
+    "for": [
+      0,
+      1,
+      3,
+      4,
+      7,
+      8,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      33,
+      34,
+      36,
+      37
+    ],
+    "forbidden": [
+      10,
+      24
+    ],
+    "force": [
+      4,
+      24,
+      36
+    ],
+    "forces": [
+      7
+    ],
+    "forest": [
+      17
+    ],
+    "forests": [
+      32
+    ],
+    "formation": [
+      37
+    ],
+    "former": [
+      4,
+      7,
+      25
+    ],
+    "fortifies": [
+      19,
+      22
+    ],
+    "fortress": [
+      13,
+      21
+    ],
+    "fortresses": [
+      18
+    ],
+    "forum": [
+      34
+    ],
+    "forums": [
+      34
+    ],
+    "found": [
+      28
+    ],
+    "founding": [
+      20
+    ],
+    "frame": [
+      32
+    ],
+    "framed": [
+      8
+    ],
+    "free": [
+      0,
+      4,
+      7,
+      15,
+      18,
+      23,
+      25,
+      27,
+      28,
+      31,
+      37
+    ],
+    "freeholds": [
+      18,
+      23
+    ],
+    "freighter": [
+      18,
+      28
+    ],
+    "french": [
+      7
+    ],
+    "frequent": [
+      37
+    ],
+    "fringe": [
+      23
+    ],
+    "from": [
+      13,
+      18,
+      24,
+      27,
+      32,
+      37
+    ],
+    "front": [
+      2
+    ],
+    "frontier": [
+      5,
+      28,
+      30
+    ],
+    "frontiers": [
+      20
+    ],
+    "frozen": [
+      17,
+      31
+    ],
+    "fuel": [
+      25,
+      37
+    ],
+    "fueled": [
+      24
+    ],
+    "full": [
+      1,
+      20,
+      23,
+      28,
+      31,
+      34
+    ],
+    "funding": [
+      33
+    ],
+    "fused": [
+      22
+    ],
+    "fusion": [
+      24
+    ],
+    "fusionist": [
+      1
+    ],
+    "futuristic": [
+      34
+    ],
+    "gage": [
+      34
+    ],
+    "game": [
+      34
+    ],
+    "gangs": [
+      13
+    ],
+    "gap": [
+      33
+    ],
+    "gate": [
+      29
+    ],
+    "gateway": [
+      19,
+      22,
+      26,
+      37
+    ],
+    "gazetteer": [
+      23
+    ],
+    "gear": [
+      9,
+      36
+    ],
+    "generation": [
+      25
+    ],
+    "generator": [
+      0,
+      20,
+      22,
+      37
+    ],
+    "genetic": [
+      0,
+      4
+    ],
+    "genre": [
+      37
+    ],
+    "geographic": [
+      23
+    ],
+    "geography": [
+      22,
+      23
+    ],
+    "ghost": [
+      28
+    ],
+    "giant": [
+      36
+    ],
+    "giver": [
+      8
+    ],
+    "giza": [
+      22
+    ],
+    "glass": [
+      27
+    ],
+    "glitter": [
+      0,
+      1,
+      7,
+      23,
+      28,
+      31,
+      33,
+      37
+    ],
+    "global": [
+      21
+    ],
+    "glow": [
+      37
+    ],
+    "gms": [
+      33
+    ],
+    "gods": [
+      37
+    ],
+    "goes": [
+      15
+    ],
+    "golden": [
+      14,
+      21,
+      26,
+      37
+    ],
+    "gone": [
+      26
+    ],
+    "good": [
+      36,
+      37
+    ],
+    "gradient": [
+      23
+    ],
+    "grande": [
+      12
+    ],
+    "grant": [
+      15
+    ],
+    "grave": [
+      23
+    ],
+    "gray": [
+      37
+    ],
+    "great": [
+      8,
+      9,
+      18,
+      21,
+      23,
+      28,
+      37
+    ],
+    "grim": [
+      25
+    ],
+    "grok": [
+      3,
+      18,
+      25
+    ],
+    "group": [
+      22
+    ],
+    "guilt": [
+      25,
+      30
+    ],
+    "gun": [
+      1,
+      9,
+      18,
+      23,
+      28,
+      33,
+      37
+    ],
+    "guns": [
+      4,
+      9,
+      31,
+      36
+    ],
+    "gunslinger": [
+      1
+    ],
+    "had": [
+      15
+    ],
+    "hagan": [
+      0,
+      32
+    ],
+    "half": [
+      16
+    ],
+    "halix": [
+      0
+    ],
+    "happened": [
+      26
+    ],
+    "hard": [
+      23
+    ],
+    "harrow": [
+      0,
+      25,
+      30
+    ],
+    "harvest": [
+      32
+    ],
+    "has": [
+      3,
+      25
+    ],
+    "hatchling": [
+      1
+    ],
+    "haunted": [
+      16
+    ],
+    "have": [
+      27,
+      36
+    ],
+    "haven": [
+      8
+    ],
+    "hazards": [
+      22
+    ],
+    "headaches": [
+      15
+    ],
+    "headhunter": [
+      1
+    ],
+    "heads": [
+      25
+    ],
+    "heart": [
+      4,
+      18,
+      23,
+      37
+    ],
+    "heavy": [
+      36
+    ],
+    "height": [
+      21
+    ],
+    "heist": [
+      26
+    ],
+    "hell": [
+      17
+    ],
+    "help": [
+      30
+    ],
+    "herd": [
+      18
+    ],
+    "here": [
+      35
+    ],
+    "heroes": [
+      5,
+      37
+    ],
+    "hidden": [
+      0,
+      2,
+      33
+    ],
+    "hides": [
+      28
+    ],
+    "high": [
+      4,
+      6,
+      37
+    ],
+    "hijacked": [
+      17
+    ],
+    "hire": [
+      18
+    ],
+    "hired": [
+      13,
+      25,
+      29,
+      33
+    ],
+    "historical": [
+      34,
+      37
+    ],
+    "historically": [
+      4,
+      22
+    ],
+    "histories": [
+      25
+    ],
+    "history": [
+      2,
+      4,
+      21,
+      34
+    ],
+    "hold": [
+      28
+    ],
+    "holding": [
+      25
+    ],
+    "hollowed": [
+      25
+    ],
+    "home": [
+      17,
+      23,
+      33
+    ],
+    "honor": [
+      5,
+      31
+    ],
+    "hook": [
+      1,
+      30
+    ],
+    "hooks": [
+      14,
+      21
+    ],
+    "hop": [
+      23
+    ],
+    "hopeful": [
+      8,
+      13
+    ],
+    "horizon": [
+      19
+    ],
+    "horizontal": [
+      33
+    ],
+    "horror": [
+      10,
+      12,
+      16,
+      23,
+      27,
+      33,
+      37
+    ],
+    "hostile": [
+      13
+    ],
+    "hound": [
+      25
+    ],
+    "hour": [
+      29
+    ],
+    "hours": [
+      21,
+      25
+    ],
+    "house": [
+      25
+    ],
+    "hovercraft": [
+      36
+    ],
+    "hovercycle": [
+      23
+    ],
+    "hovercycles": [
+      33
+    ],
+    "http": [
+      34
+    ],
+    "https": [
+      34
+    ],
+    "hub": [
+      8,
+      23
+    ],
+    "human": [
+      4,
+      21,
+      25,
+      36,
+      37
+    ],
+    "humanity": [
+      36
+    ],
+    "humanoid": [
+      37
+    ],
+    "humans": [
+      4,
+      8,
+      12
+    ],
+    "humming": [
+      23
+    ],
+    "hundreds": [
+      36
+    ],
+    "hunt": [
+      30
+    ],
+    "hunted": [
+      30
+    ],
+    "hunter": [
+      1
+    ],
+    "hunters": [
+      4
+    ],
+    "hunting": [
+      36
+    ],
+    "ice": [
+      18,
+      23,
+      28,
+      31
+    ],
+    "idea": [
+      0
+    ],
+    "idealism": [
+      37
+    ],
+    "ideas": [
+      32
+    ],
+    "identify": [
+      26
+    ],
+    "illegal": [
+      3,
+      33
+    ],
+    "illinois": [
+      4,
+      6,
+      23,
+      37
+    ],
+    "illiterate": [
+      25
+    ],
+    "imperium": [
+      9
+    ],
+    "implants": [
+      1,
+      5
+    ],
+    "implication": [
+      36
+    ],
+    "inbound": [
+      29
+    ],
+    "include": [
+      6
+    ],
+    "includes": [
+      6,
+      18
+    ],
+    "including": [
+      30
+    ],
+    "incursion": [
+      2,
+      12
+    ],
+    "index": [
+      34,
+      35
+    ],
+    "indiana": [
+      6,
+      23
+    ],
+    "industrial": [
+      4,
+      9,
+      23
+    ],
+    "industry": [
+      23,
+      37
+    ],
+    "infernal": [
+      20
+    ],
+    "information": [
+      4
+    ],
+    "infrastructure": [
+      21
+    ],
+    "ink": [
+      0,
+      25
+    ],
+    "inner": [
+      37
+    ],
+    "innovation": [
+      23
+    ],
+    "insanity": [
+      1,
+      36
+    ],
+    "inside": [
+      19,
+      26
+    ],
+    "intelligence": [
+      37
+    ],
+    "intelligences": [
+      10,
+      12
+    ],
+    "interest": [
+      25
+    ],
+    "internal": [
+      6
+    ],
+    "intersection": [
+      37
+    ],
+    "intervene": [
+      5
+    ],
+    "into": [
+      16,
+      21,
+      23,
+      37
+    ],
+    "intrigue": [
+      9,
+      23,
+      25
+    ],
+    "invasions": [
+      20
+    ],
+    "investigation": [
+      1,
+      11,
+      32
+    ],
+    "ion": [
+      36
+    ],
+    "iowa": [
+      4,
+      37
+    ],
+    "iron": [
+      4,
+      18,
+      23,
+      37
+    ],
+    "ishpeming": [
+      9,
+      28
+    ],
+    "isolated": [
+      18,
+      23
+    ],
+    "isp": [
+      24,
+      37
+    ],
+    "iss": [
+      13,
+      23,
+      24,
+      25,
+      30
+    ],
+    "it's": [
+      31
+    ],
+    "items": [
+      3
+    ],
+    "its": [
+      21,
+      37
+    ],
+    "jalen": [
+      0,
+      25
+    ],
+    "jedi": [
+      5
+    ],
+    "juicer": [
+      1,
+      36
+    ],
+    "karl": [
+      0
+    ],
+    "keep": [
+      31
+    ],
+    "keg": [
+      29
+    ],
+    "kentucky": [
+      6,
+      17,
+      37
+    ],
+    "key": [
+      25
+    ],
+    "kids": [
+      25
+    ],
+    "kill": [
+      27
+    ],
+    "kills": [
+      21
+    ],
+    "kingdom": [
+      11,
+      20
+    ],
+    "kingdoms": [
+      12,
+      20
+    ],
+    "kitchen": [
+      37
+    ],
+    "kittani": [
+      10
+    ],
+    "knight": [
+      1,
+      23,
+      29
+    ],
+    "knights": [
+      5,
+      30,
+      32
+    ],
+    "known": [
+      4
+    ],
+    "kydians": [
+      10
+    ],
+    "labs": [
+      4,
+      15
+    ],
+    "lake": [
+      18,
+      28
+    ],
+    "lakes": [
+      8,
+      9,
+      18,
+      23,
+      28,
+      37
+    ],
+    "lakeside": [
+      0
+    ],
+    "large": [
+      4
+    ],
+    "largely": [
+      12
+    ],
+    "laser": [
+      1,
+      36
+    ],
+    "last": [
+      4,
+      21,
+      25
+    ],
+    "law": [
+      30
+    ],
+    "lawrence": [
+      23,
+      31
+    ],
+    "layers": [
+      27
+    ],
+    "lazlo": [
+      0,
+      8,
+      15,
+      16,
+      18,
+      23,
+      25,
+      27,
+      37
+    ],
+    "lead": [
+      25
+    ],
+    "leader": [
+      0,
+      30
+    ],
+    "leadership": [
+      0
+    ],
+    "least": [
+      37
+    ],
+    "leave": [
+      23,
+      32
+    ],
+    "level": [
+      25,
+      36,
+      37
+    ],
+    "levels": [
+      21
+    ],
+    "ley": [
+      0,
+      1,
+      16,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24,
+      29,
+      33,
+      37
+    ],
+    "libraries": [
+      15
+    ],
+    "library": [
+      13,
+      25
+    ],
+    "license": [
+      34
+    ],
+    "licensed": [
+      34
+    ],
+    "lie": [
+      33
+    ],
+    "lies": [
+      25
+    ],
+    "lifelong": [
+      30
+    ],
+    "lifespan": [
+      1
+    ],
+    "light": [
+      22,
+      25
+    ],
+    "lights": [
+      37
+    ],
+    "like": [
+      27,
+      32,
+      33,
+      37
+    ],
+    "line": [
+      0,
+      1,
+      17,
+      21,
+      22,
+      33
+    ],
+    "lineage": [
+      6
+    ],
+    "lines": [
+      16,
+      21,
+      22,
+      24,
+      37
+    ],
+    "link": [
+      34
+    ],
+    "linked": [
+      37
+    ],
+    "linking": [
+      18
+    ],
+    "liquidity": [
+      27
+    ],
+    "list": [
+      14
+    ],
+    "lit": [
+      18
+    ],
+    "literacy": [
+      4,
+      13,
+      25
+    ],
+    "lives": [
+      25
+    ],
+    "living": [
+      13
+    ],
+    "locals": [
+      33
+    ],
+    "locations": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19
+    ],
+    "logistics": [
+      23
+    ],
+    "lone": [
+      0,
+      4
+    ],
+    "long": [
+      29
+    ],
+    "lonovich": [
+      0
+    ],
+    "loops": [
+      21
+    ],
+    "loose": [
+      6
+    ],
+    "loot": [
+      25
+    ],
+    "looters": [
+      1
+    ],
+    "lord": [
+      0,
+      28
+    ],
+    "lore": [
+      0,
+      8,
+      20,
+      21,
+      22,
+      23
+    ],
+    "loses": [
+      33
+    ],
+    "loss": [
+      36
+    ],
+    "lost": [
+      14,
+      23
+    ],
+    "louis": [
+      19,
+      22,
+      26,
+      37
+    ],
+    "lovecraftian": [
+      10
+    ],
+    "loyalty": [
+      13,
+      30
+    ],
+    "machines": [
+      24
+    ],
+    "mad": [
+      0,
+      16
+    ],
+    "madhaven": [
+      16,
+      23,
+      27,
+      37
+    ],
+    "madness": [
+      16,
+      27
+    ],
+    "mages": [
+      4,
+      22,
+      24,
+      30
+    ],
+    "magic": [
+      1,
+      3,
+      4,
+      6,
+      11,
+      13,
+      14,
+      17,
+      19,
+      20,
+      22,
+      23,
+      24,
+      29,
+      36,
+      37
+    ],
+    "magical": [
+      6,
+      22,
+      37
+    ],
+    "major": [
+      4,
+      6,
+      7,
+      11
+    ],
+    "malfunction": [
+      26
+    ],
+    "man": [
+      0,
+      37
+    ],
+    "management": [
+      33
+    ],
+    "manhattan": [
+      16,
+      37
+    ],
+    "manifests": [
+      13
+    ],
+    "manistique": [
+      9
+    ],
+    "mannequins": [
+      23
+    ],
+    "manufacturing": [
+      6
+    ],
+    "many": [
+      4,
+      20
+    ],
+    "map": [
+      27,
+      37
+    ],
+    "maps": [
+      16
+    ],
+    "mara": [
+      0,
+      31
+    ],
+    "markdown": [
+      34
+    ],
+    "marked": [
+      4,
+      28
+    ],
+    "market": [
+      0,
+      3,
+      6,
+      10,
+      13,
+      18,
+      23,
+      25,
+      27,
+      28,
+      37
+    ],
+    "marketplaces": [
+      10
+    ],
+    "markets": [
+      6,
+      9
+    ],
+    "maryland": [
+      2
+    ],
+    "mass": [
+      21,
+      37
+    ],
+    "massive": [
+      7,
+      13
+    ],
+    "materializes": [
+      26
+    ],
+    "may": [
+      22,
+      30,
+      36
+    ],
+    "mdc": [
+      26,
+      33,
+      36,
+      37
+    ],
+    "meaning": [
+      37
+    ],
+    "mecha": [
+      24,
+      37
+    ],
+    "mechanical": [
+      29
+    ],
+    "mechanoid": [
+      2
+    ],
+    "meets": [
+      33
+    ],
+    "mega": [
+      37
+    ],
+    "megadungeon": [
+      16
+    ],
+    "megalopolis": [
+      18
+    ],
+    "megaverse": [
+      10,
+      22,
+      34,
+      37
+    ],
+    "melee": [
+      36
+    ],
+    "melter": [
+      1
+    ],
+    "melters": [
+      24
+    ],
+    "melting": [
+      8
+    ],
+    "member": [
+      4
+    ],
+    "memory": [
+      25
+    ],
+    "men": [
+      1
+    ],
+    "mentions": [
+      34
+    ],
+    "merc": [
+      1,
+      3,
+      23
+    ],
+    "mercantile": [
+      9
+    ],
+    "mercenary": [
+      1
+    ],
+    "mercs": [
+      13,
+      19,
+      25,
+      30,
+      37
+    ],
+    "mexico": [
+      12,
+      37
+    ],
+    "michigan": [
+      9
+    ],
+    "micro": [
+      21
+    ],
+    "microstamps": [
+      32
+    ],
+    "mid": [
+      25
+    ],
+    "middleman": [
+      3
+    ],
+    "midwest": [
+      4,
+      11,
+      13
+    ],
+    "military": [
+      1,
+      4,
+      22
+    ],
+    "millennium": [
+      15,
+      23
+    ],
+    "millions": [
+      21
+    ],
+    "mind": [
+      1,
+      24
+    ],
+    "mini": [
+      36
+    ],
+    "minion": [
+      10,
+      20
+    ],
+    "minneapolis": [
+      11
+    ],
+    "minnesota": [
+      11
+    ],
+    "minor": [
+      24
+    ],
+    "minute": [
+      26
+    ],
+    "minutes": [
+      17,
+      23,
+      26
+    ],
+    "miracles": [
+      17
+    ],
+    "miraheze": [
+      34
+    ],
+    "mirror": [
+      26,
+      34
+    ],
+    "missile": [
+      25
+    ],
+    "missiles": [
+      29,
+      36
+    ],
+    "missing": [
+      15,
+      28
+    ],
+    "mississippi": [
+      17
+    ],
+    "missouri": [
+      4
+    ],
+    "mode": [
+      20
+    ],
+    "modern": [
+      21
+    ],
+    "modes": [
+      20
+    ],
+    "momma": [
+      0
+    ],
+    "monolith": [
+      6
+    ],
+    "monster": [
+      18
+    ],
+    "monsters": [
+      17,
+      37
+    ],
+    "monstrous": [
+      30
+    ],
+    "moral": [
+      1,
+      5,
+      11,
+      37
+    ],
+    "more": [
+      22
+    ],
+    "mortgaged": [
+      27
+    ],
+    "most": [
+      16
+    ],
+    "mounted": [
+      36
+    ],
+    "mounts": [
+      32
+    ],
+    "move": [
+      25
+    ],
+    "movement": [
+      23
+    ],
+    "moves": [
+      25
+    ],
+    "multi": [
+      15,
+      17,
+      37
+    ],
+    "must": [
+      31
+    ],
+    "mutants": [
+      16,
+      27
+    ],
+    "mystery": [
+      28,
+      32
+    ],
+    "mystic": [
+      1
+    ],
+    "mythic": [
+      21
+    ],
+    "mythology": [
+      37
+    ],
+    "nailed": [
+      23
+    ],
+    "naive": [
+      37
+    ],
+    "name": [
+      0
+    ],
+    "named": [
+      6,
+      8,
+      32
+    ],
+    "names": [
+      0
+    ],
+    "namesake": [
+      0
+    ],
+    "narrative": [
+      23
+    ],
+    "native": [
+      37
+    ],
+    "natural": [
+      21
+    ],
+    "near": [
+      4,
+      11,
+      20,
+      24,
+      37
+    ],
+    "need": [
+      19
+    ],
+    "needs": [
+      37
+    ],
+    "nega": [
+      1
+    ],
+    "nema": [
+      21
+    ],
+    "nemeses": [
+      2
+    ],
+    "net": [
+      34
+    ],
+    "network": [
+      21
+    ],
+    "networks": [
+      3
+    ],
+    "neutral": [
+      29
+    ],
+    "never": [
+      26
+    ],
+    "new": [
+      1,
+      23,
+      25,
+      29
+    ],
+    "newborn": [
+      17,
+      29
+    ],
+    "news": [
+      27
+    ],
+    "next": [
+      25
+    ],
+    "nexus": [
+      17,
+      22,
+      29,
+      37
+    ],
+    "nexuses": [
+      21,
+      22,
+      24
+    ],
+    "night": [
+      22,
+      37
+    ],
+    "node": [
+      27
+    ],
+    "non": [
+      0,
+      25,
+      37
+    ],
+    "nonhumans": [
+      13
+    ],
+    "noon": [
+      27
+    ],
+    "north": [
+      4,
+      5,
+      13,
+      17,
+      19,
+      22,
+      23
+    ],
+    "northeast": [
+      2,
+      4,
+      6,
+      7,
+      8,
+      15,
+      16,
+      18,
+      37
+    ],
+    "northeastern": [
+      13,
+      16,
+      18,
+      23
+    ],
+    "northern": [
+      9,
+      12,
+      18,
+      23,
+      28,
+      37
+    ],
+    "not": [
+      1,
+      6,
+      23,
+      34,
+      36
+    ],
+    "notable": [
+      0
+    ],
+    "notably": [
+      22
+    ],
+    "note": [
+      34
+    ],
+    "notes": [
+      33
+    ],
+    "noticed": [
+      27
+    ],
+    "npcs": [
+      0,
+      25
+    ],
+    "occupation": [
+      4
+    ],
+    "occupational": [
+      1
+    ],
+    "off": [
+      21
+    ],
+    "offended": [
+      23
+    ],
+    "official": [
+      34
+    ],
+    "often": [
+      5,
+      8,
+      9,
+      20,
+      22,
+      36
+    ],
+    "ohio": [
+      6,
+      17,
+      23,
+      37
+    ],
+    "old": [
+      11,
+      19
+    ],
+    "once": [
+      21
+    ],
+    "one": [
+      8,
+      25,
+      37
+    ],
+    "only": [
+      0,
+      18,
+      23,
+      34
+    ],
+    "ontario": [
+      23
+    ],
+    "onto": [
+      20,
+      37
+    ],
+    "oop": [
+      34
+    ],
+    "open": [
+      21,
+      22,
+      26,
+      29,
+      37
+    ],
+    "opens": [
+      17,
+      21,
+      26
+    ],
+    "operator": [
+      0,
+      1
+    ],
+    "opportunistic": [
+      7
+    ],
+    "optimist": [
+      25
+    ],
+    "optional": [
+      25
+    ],
+    "optionally": [
+      34
+    ],
+    "order": [
+      5,
+      30
+    ],
+    "ordered": [
+      30
+    ],
+    "orders": [
+      0
+    ],
+    "org": [
+      34
+    ],
+    "original": [
+      0,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34
+    ],
+    "other": [
+      22,
+      37
+    ],
+    "out": [
+      19
+    ],
+    "outlaw": [
+      25
+    ],
+    "outposts": [
+      18
+    ],
+    "outside": [
+      13
+    ],
+    "over": [
+      4,
+      21,
+      33
+    ],
+    "overhead": [
+      25
+    ],
+    "overload": [
+      37
+    ],
+    "overrun": [
+      14
+    ],
+    "overview": [
+      34,
+      37
+    ],
+    "own": [
+      37
+    ],
+    "pack": [
+      0,
+      25,
+      30
+    ],
+    "pack's": [
+      30
+    ],
+    "pacts": [
+      24
+    ],
+    "page": [
+      25
+    ],
+    "paladin": [
+      1,
+      5
+    ],
+    "palladium": [
+      34,
+      37
+    ],
+    "palladiumbooks": [
+      34
+    ],
+    "panhandle": [
+      4
+    ],
+    "paper": [
+      25
+    ],
+    "parade": [
+      13
+    ],
+    "paragraphs": [
+      34
+    ],
+    "paranormal": [
+      0,
+      8
+    ],
+    "parks": [
+      14
+    ],
+    "particle": [
+      36
+    ],
+    "parties": [
+      1
+    ],
+    "partner": [
+      7
+    ],
+    "parts": [
+      4,
+      6,
+      28
+    ],
+    "party": [
+      25,
+      32
+    ],
+    "party's": [
+      25
+    ],
+    "patrol": [
+      25
+    ],
+    "patron": [
+      6,
+      7
+    ],
+    "pcs": [
+      18,
+      25,
+      26,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "peace": [
+      37
+    ],
+    "peak": [
+      36
+    ],
+    "pen": [
+      16
+    ],
+    "peninsula": [
+      9,
+      16,
+      37
+    ],
+    "pennsylvania": [
+      23
+    ],
+    "people": [
+      16,
+      25
+    ],
+    "perfect": [
+      16
+    ],
+    "permanent": [
+      19,
+      21,
+      22,
+      25,
+      26,
+      37
+    ],
+    "permission": [
+      34
+    ],
+    "permissioned": [
+      35
+    ],
+    "permits": [
+      34
+    ],
+    "personal": [
+      36
+    ],
+    "persons": [
+      25
+    ],
+    "phenomena": [
+      22
+    ],
+    "physics": [
+      37
+    ],
+    "pieces": [
+      28
+    ],
+    "pilot": [
+      1,
+      31
+    ],
+    "pirates": [
+      28
+    ],
+    "pitch": [
+      37
+    ],
+    "place": [
+      34,
+      35
+    ],
+    "places": [
+      22,
+      37
+    ],
+    "plague": [
+      24
+    ],
+    "planet": [
+      37
+    ],
+    "planetary": [
+      22,
+      37
+    ],
+    "planets": [
+      22
+    ],
+    "plans": [
+      25
+    ],
+    "plant": [
+      19
+    ],
+    "plasma": [
+      36
+    ],
+    "plato": [
+      0,
+      8,
+      15
+    ],
+    "play": [
+      11,
+      18,
+      23,
+      37
+    ],
+    "player": [
+      0,
+      36
+    ],
+    "players": [
+      25
+    ],
+    "playing": [
+      34
+    ],
+    "plot": [
+      31,
+      36
+    ],
+    "pneuma": [
+      28
+    ],
+    "points": [
+      37
+    ],
+    "poison": [
+      27
+    ],
+    "poles": [
+      6
+    ],
+    "policy": [
+      34
+    ],
+    "political": [
+      15,
+      23,
+      29
+    ],
+    "politics": [
+      23,
+      37
+    ],
+    "portal": [
+      37
+    ],
+    "portrayals": [
+      4
+    ],
+    "post": [
+      5,
+      20,
+      37
+    ],
+    "poster": [
+      23
+    ],
+    "pot": [
+      8
+    ],
+    "potential": [
+      37
+    ],
+    "pour": [
+      21
+    ],
+    "powder": [
+      29
+    ],
+    "power": [
+      0,
+      1,
+      4,
+      6,
+      7,
+      20,
+      21,
+      22,
+      23,
+      25,
+      29,
+      33,
+      34,
+      36,
+      37
+    ],
+    "powered": [
+      24
+    ],
+    "powers": [
+      6
+    ],
+    "ppe": [
+      21,
+      22,
+      24,
+      27,
+      33,
+      37
+    ],
+    "practical": [
+      23
+    ],
+    "pragmatic": [
+      0
+    ],
+    "pre": [
+      0,
+      2,
+      3,
+      8,
+      16,
+      21,
+      23,
+      25,
+      27
+    ],
+    "preacher": [
+      0
+    ],
+    "precedence": [
+      34
+    ],
+    "predict": [
+      26
+    ],
+    "premise": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "presence": [
+      22
+    ],
+    "preserved": [
+      23
+    ],
+    "pressure": [
+      23
+    ],
+    "priceless": [
+      25
+    ],
+    "primary": [
+      37
+    ],
+    "prisons": [
+      22
+    ],
+    "problem": [
+      1
+    ],
+    "processing": [
+      16
+    ],
+    "professional": [
+      1
+    ],
+    "profitable": [
+      27
+    ],
+    "progressive": [
+      36
+    ],
+    "project": [
+      37
+    ],
+    "projectile": [
+      9
+    ],
+    "promise": [
+      34
+    ],
+    "promotion": [
+      30
+    ],
+    "proof": [
+      28
+    ],
+    "propaganda": [
+      4,
+      31
+    ],
+    "propagandized": [
+      13
+    ],
+    "prosek": [
+      0
+    ],
+    "protect": [
+      25
+    ],
+    "protocol": [
+      25
+    ],
+    "prototype": [
+      24
+    ],
+    "psi": [
+      1,
+      4,
+      5,
+      23,
+      24,
+      36
+    ],
+    "psionics": [
+      24,
+      37
+    ],
+    "psychic": [
+      1,
+      5,
+      17,
+      27,
+      37
+    ],
+    "psychics": [
+      1,
+      24
+    ],
+    "psycho": [
+      25
+    ],
+    "psyscape": [
+      17
+    ],
+    "public": [
+      0,
+      2,
+      3,
+      4,
+      6,
+      8,
+      23,
+      25,
+      31,
+      34
+    ],
+    "publicly": [
+      6
+    ],
+    "published": [
+      20
+    ],
+    "pulp": [
+      37
+    ],
+    "pulse": [
+      26
+    ],
+    "punishes": [
+      37
+    ],
+    "puppetmaster": [
+      2
+    ],
+    "pure": [
+      22,
+      37
+    ],
+    "pyramids": [
+      24
+    ],
+    "quakes": [
+      21
+    ],
+    "quantum": [
+      26
+    ],
+    "quebec": [
+      0,
+      4,
+      7,
+      15,
+      18,
+      23,
+      28,
+      31,
+      37
+    ],
+    "quebec's": [
+      31
+    ],
+    "queen": [
+      28
+    ],
+    "quest": [
+      3,
+      8
+    ],
+    "questioning": [
+      0
+    ],
+    "quietly": [
+      28
+    ],
+    "quote": [
+      34
+    ],
+    "race": [
+      17
+    ],
+    "races": [
+      10
+    ],
+    "racial": [
+      1
+    ],
+    "raid": [
+      10,
+      23,
+      25
+    ],
+    "raiders": [
+      17
+    ],
+    "raids": [
+      10,
+      16,
+      18
+    ],
+    "rail": [
+      4,
+      31,
+      36
+    ],
+    "rain": [
+      25
+    ],
+    "raising": [
+      21
+    ],
+    "ranchers": [
+      14
+    ],
+    "random": [
+      22,
+      23
+    ],
+    "range": [
+      29
+    ],
+    "ranger": [
+      18
+    ],
+    "rangers": [
+      18
+    ],
+    "rare": [
+      37
+    ],
+    "rarely": [
+      37
+    ],
+    "rat": [
+      1
+    ],
+    "rats": [
+      25
+    ],
+    "rccs": [
+      1
+    ],
+    "rcsg": [
+      19,
+      22,
+      26
+    ],
+    "realities": [
+      37
+    ],
+    "reality": [
+      17,
+      26
+    ],
+    "rearmament": [
+      28
+    ],
+    "rebuilding": [
+      20
+    ],
+    "recharges": [
+      24
+    ],
+    "recommended": [
+      28
+    ],
+    "recon": [
+      18,
+      23
+    ],
+    "recover": [
+      13
+    ],
+    "reddit": [
+      34
+    ],
+    "redistribution": [
+      34
+    ],
+    "reflexes": [
+      36
+    ],
+    "refugee": [
+      0,
+      5,
+      11,
+      13,
+      23,
+      30,
+      37
+    ],
+    "refugees": [
+      11,
+      20,
+      30
+    ],
+    "region": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      17,
+      18,
+      19,
+      22,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "regional": [
+      23
+    ],
+    "relative": [
+      12,
+      37
+    ],
+    "relatively": [
+      6
+    ],
+    "releases": [
+      21
+    ],
+    "relic": [
+      24
+    ],
+    "remain": [
+      1
+    ],
+    "repo": [
+      34
+    ],
+    "republicans": [
+      2
+    ],
+    "rescue": [
+      25
+    ],
+    "reset": [
+      37
+    ],
+    "reshaping": [
+      21
+    ],
+    "resistant": [
+      1
+    ],
+    "resort": [
+      4
+    ],
+    "resource": [
+      34
+    ],
+    "rest": [
+      19
+    ],
+    "retrieved": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      34,
+      36,
+      37
+    ],
+    "returned": [
+      10
+    ],
+    "returns": [
+      21
+    ],
+    "reveal": [
+      28,
+      33
+    ],
+    "reward": [
+      33
+    ],
+    "rewards": [
+      25
+    ],
+    "ride": [
+      33
+    ],
+    "ridge": [
+      33
+    ],
+    "ridgeline": [
+      33
+    ],
+    "ridges": [
+      18,
+      23
+    ],
+    "rift": [
+      14,
+      17,
+      19,
+      21,
+      22,
+      26,
+      33,
+      37
+    ],
+    "rifting": [
+      22,
+      24
+    ],
+    "rifts": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      34,
+      36,
+      37
+    ],
+    "riftsr": [
+      34
+    ],
+    "rights": [
+      28
+    ],
+    "rio": [
+      12
+    ],
+    "rival": [
+      7
+    ],
+    "rivers": [
+      22,
+      37
+    ],
+    "road": [
+      23
+    ],
+    "roads": [
+      23
+    ],
+    "robot": [
+      1,
+      2
+    ],
+    "robots": [
+      4,
+      9,
+      32,
+      36
+    ],
+    "rogue": [
+      0,
+      1,
+      25
+    ],
+    "role": [
+      0,
+      34
+    ],
+    "roleplay": [
+      29
+    ],
+    "roles": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+    ],
+    "roughly": [
+      37
+    ],
+    "routes": [
+      22
+    ],
+    "rpa": [
+      1
+    ],
+    "rpg": [
+      34
+    ],
+    "ruin": [
+      19
+    ],
+    "ruined": [
+      18,
+      37
+    ],
+    "ruins": [
+      4,
+      8,
+      16,
+      23,
+      37
+    ],
+    "rule": [
+      37
+    ],
+    "rumor": [
+      25
+    ],
+    "run": [
+      3
+    ],
+    "rune": [
+      10,
+      24
+    ],
+    "running": [
+      0
+    ],
+    "runs": [
+      13,
+      33
+    ],
+    "safe": [
+      8,
+      13
+    ],
+    "safehouse": [
+      25
+    ],
+    "salvage": [
+      28
+    ],
+    "samas": [
+      25,
+      36
+    ],
+    "sandbox": [
+      16,
+      23
+    ],
+    "sane": [
+      23
+    ],
+    "sapling": [
+      15,
+      23
+    ],
+    "satellite": [
+      13
+    ],
+    "saturated": [
+      17
+    ],
+    "save": [
+      25,
+      37
+    ],
+    "scale": [
+      20,
+      36,
+      37
+    ],
+    "scan": [
+      26
+    ],
+    "scavenger": [
+      32
+    ],
+    "scenario": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      21,
+      22,
+      24,
+      36,
+      37
+    ],
+    "scenarios": [
+      4,
+      36,
+      37
+    ],
+    "scenes": [
+      25,
+      33
+    ],
+    "schemes": [
+      2
+    ],
+    "scholar": [
+      0,
+      1,
+      8,
+      25
+    ],
+    "scholarly": [
+      15,
+      23
+    ],
+    "scholars": [
+      1,
+      8,
+      25
+    ],
+    "science": [
+      0,
+      26
+    ],
+    "scientist": [
+      1
+    ],
+    "scientists": [
+      19
+    ],
+    "scout": [
+      1,
+      23
+    ],
+    "scouts": [
+      28
+    ],
+    "scrap": [
+      0
+    ],
+    "scrape": [
+      34
+    ],
+    "sdc": [
+      26,
+      37
+    ],
+    "sea": [
+      21
+    ],
+    "search": [
+      34
+    ],
+    "seaway": [
+      23,
+      31
+    ],
+    "seceded": [
+      7
+    ],
+    "secession": [
+      4
+    ],
+    "secondary": [
+      34
+    ],
+    "secret": [
+      13,
+      23,
+      25
+    ],
+    "secretive": [
+      6
+    ],
+    "security": [
+      29
+    ],
+    "seeds": [
+      13,
+      15,
+      16,
+      17,
+      18,
+      19,
+      23
+    ],
+    "selectively": [
+      30
+    ],
+    "sell": [
+      27
+    ],
+    "sells": [
+      9
+    ],
+    "sensors": [
+      19,
+      26
+    ],
+    "sentence": [
+      37
+    ],
+    "sentient": [
+      29
+    ],
+    "serial": [
+      32
+    ],
+    "server": [
+      27
+    ],
+    "set": [
+      21,
+      28
+    ],
+    "setting": [
+      3,
+      14,
+      37
+    ],
+    "settings": [
+      37
+    ],
+    "shadow": [
+      3
+    ],
+    "shantytowns": [
+      13
+    ],
+    "shell": [
+      33
+    ],
+    "shemarrian": [
+      2,
+      32
+    ],
+    "shifter": [
+      1,
+      24,
+      26
+    ],
+    "shipping": [
+      18
+    ],
+    "shoot": [
+      36
+    ],
+    "shop": [
+      34
+    ],
+    "short": [
+      1,
+      23,
+      34
+    ],
+    "should": [
+      37
+    ],
+    "show": [
+      25
+    ],
+    "shrine": [
+      0
+    ],
+    "shut": [
+      27
+    ],
+    "sides": [
+      30,
+      37
+    ],
+    "siege": [
+      1,
+      11
+    ],
+    "signal": [
+      27
+    ],
+    "signature": [
+      36,
+      37
+    ],
+    "signatures": [
+      27
+    ],
+    "silence": [
+      33
+    ],
+    "simvan": [
+      18
+    ],
+    "single": [
+      25
+    ],
+    "sink": [
+      37
+    ],
+    "sister": [
+      25
+    ],
+    "sites": [
+      22
+    ],
+    "skeletal": [
+      4
+    ],
+    "skies": [
+      21
+    ],
+    "skull": [
+      4,
+      28,
+      37
+    ],
+    "slammed": [
+      16
+    ],
+    "slaughter": [
+      32
+    ],
+    "slave": [
+      10,
+      37
+    ],
+    "slavers": [
+      10,
+      16
+    ],
+    "slick": [
+      25
+    ],
+    "smell": [
+      25,
+      32
+    ],
+    "smiling": [
+      27
+    ],
+    "smuggled": [
+      15
+    ],
+    "smuggling": [
+      3
+    ],
+    "social": [
+      21,
+      33,
+      37
+    ],
+    "solar": [
+      37
+    ],
+    "soldier": [
+      1
+    ],
+    "solstice": [
+      17,
+      22,
+      29,
+      37
+    ],
+    "solstices": [
+      22
+    ],
+    "solvers": [
+      1
+    ],
+    "some": [
+      27
+    ],
+    "someone": [
+      33
+    ],
+    "something": [
+      19
+    ],
+    "soul": [
+      27
+    ],
+    "souls": [
+      16,
+      27
+    ],
+    "source": [
+      37
+    ],
+    "sources": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      34,
+      36
+    ],
+    "south": [
+      14,
+      18,
+      37
+    ],
+    "southeast": [
+      14
+    ],
+    "southern": [
+      23
+    ],
+    "southwest": [
+      12
+    ],
+    "space": [
+      22,
+      37
+    ],
+    "sparingly": [
+      33
+    ],
+    "sparking": [
+      31
+    ],
+    "sparse": [
+      23
+    ],
+    "species": [
+      15
+    ],
+    "spell": [
+      24
+    ],
+    "spellcraft": [
+      24
+    ],
+    "spies": [
+      13
+    ],
+    "spike": [
+      27
+    ],
+    "spill": [
+      20
+    ],
+    "spillover": [
+      14
+    ],
+    "spine": [
+      37
+    ],
+    "spinoff": [
+      34
+    ],
+    "spirits": [
+      16
+    ],
+    "splugorth": [
+      0,
+      10,
+      16,
+      18,
+      24,
+      27
+    ],
+    "splynncryth": [
+      0
+    ],
+    "stable": [
+      26
+    ],
+    "stakes": [
+      25,
+      29
+    ],
+    "stalker": [
+      1
+    ],
+    "stalkers": [
+      4,
+      24
+    ],
+    "star": [
+      0,
+      4
+    ],
+    "start": [
+      32
+    ],
+    "stat": [
+      1
+    ],
+    "state": [
+      2,
+      6,
+      7,
+      8,
+      11,
+      15,
+      17
+    ],
+    "states": [
+      4,
+      6,
+      20
+    ],
+    "status": [
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "stay": [
+      26
+    ],
+    "stays": [
+      25
+    ],
+    "still": [
+      16,
+      21,
+      23,
+      26
+    ],
+    "stitching": [
+      23
+    ],
+    "stock": [
+      16,
+      27
+    ],
+    "stocks": [
+      27
+    ],
+    "stonehenge": [
+      22
+    ],
+    "store": [
+      34
+    ],
+    "stores": [
+      25
+    ],
+    "storm": [
+      14,
+      22,
+      33
+    ],
+    "storms": [
+      18,
+      21,
+      27
+    ],
+    "stormspire": [
+      6,
+      17,
+      29
+    ],
+    "story": [
+      29,
+      30
+    ],
+    "strand": [
+      27
+    ],
+    "stranger": [
+      37
+    ],
+    "strangers": [
+      33
+    ],
+    "stratified": [
+      13
+    ],
+    "street": [
+      25,
+      27
+    ],
+    "streets": [
+      27
+    ],
+    "strength": [
+      37
+    ],
+    "strict": [
+      23
+    ],
+    "strong": [
+      37
+    ],
+    "stronger": [
+      24
+    ],
+    "strongest": [
+      4
+    ],
+    "stronghold": [
+      37
+    ],
+    "structural": [
+      1,
+      3,
+      37
+    ],
+    "structure": [
+      26
+    ],
+    "studies": [
+      19,
+      22
+    ],
+    "study": [
+      22
+    ],
+    "style": [
+      36
+    ],
+    "subtle": [
+      2,
+      21
+    ],
+    "subway": [
+      16,
+      23,
+      27
+    ],
+    "summaries": [
+      34
+    ],
+    "summary": [
+      4,
+      21,
+      34
+    ],
+    "summoning": [
+      24
+    ],
+    "super": [
+      1,
+      36
+    ],
+    "supernatural": [
+      4,
+      12
+    ],
+    "superpower": [
+      9
+    ],
+    "supremacist": [
+      37
+    ],
+    "supremacy": [
+      4
+    ],
+    "surfaces": [
+      21
+    ],
+    "surge": [
+      17,
+      22,
+      29
+    ],
+    "survival": [
+      37
+    ],
+    "survives": [
+      21,
+      27
+    ],
+    "swamp": [
+      14,
+      37
+    ],
+    "swaths": [
+      4
+    ],
+    "sword": [
+      1,
+      23
+    ],
+    "swords": [
+      5,
+      24
+    ],
+    "synchronizes": [
+      26
+    ],
+    "synthesis": [
+      3,
+      18,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "system": [
+      37
+    ],
+    "table": [
+      28
+    ],
+    "tag": [
+      25
+    ],
+    "tags": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      22,
+      24,
+      34,
+      37
+    ],
+    "talents": [
+      24
+    ],
+    "tank": [
+      36,
+      37
+    ],
+    "tap": [
+      33
+    ],
+    "tapping": [
+      33
+    ],
+    "tarn": [
+      0,
+      8,
+      20
+    ],
+    "tarn's": [
+      25
+    ],
+    "tarp": [
+      23
+    ],
+    "tattoos": [
+      24
+    ],
+    "teacher": [
+      13,
+      25
+    ],
+    "tear": [
+      21
+    ],
+    "tears": [
+      22,
+      37
+    ],
+    "tech": [
+      1,
+      2,
+      3,
+      4,
+      21,
+      36,
+      37
+    ],
+    "techno": [
+      1,
+      6,
+      8,
+      24,
+      37
+    ],
+    "technological": [
+      21,
+      37
+    ],
+    "technology": [
+      36
+    ],
+    "tells": [
+      23,
+      29,
+      32
+    ],
+    "template": [
+      34
+    ],
+    "tennessee": [
+      6
+    ],
+    "tens": [
+      36
+    ],
+    "tension": [
+      17
+    ],
+    "term": [
+      37
+    ],
+    "terminal": [
+      25
+    ],
+    "terrified": [
+      23
+    ],
+    "testing": [
+      32
+    ],
+    "texas": [
+      4
+    ],
+    "that": [
+      19,
+      21,
+      23,
+      28,
+      33,
+      37
+    ],
+    "the": [
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      13,
+      14,
+      15,
+      16,
+      17,
+      19,
+      20,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      37
+    ],
+    "theater": [
+      13,
+      23
+    ],
+    "them": [
+      22,
+      37
+    ],
+    "theme": [
+      0,
+      12,
+      30
+    ],
+    "themes": [
+      0,
+      2,
+      4,
+      5,
+      6,
+      9,
+      17,
+      22,
+      24,
+      31,
+      36
+    ],
+    "then": [
+      36
+    ],
+    "they": [
+      22,
+      29
+    ],
+    "thin": [
+      17
+    ],
+    "think": [
+      33
+    ],
+    "this": [
+      34,
+      37
+    ],
+    "those": [
+      1
+    ],
+    "thousands": [
+      36
+    ],
+    "threads": [
+      34
+    ],
+    "threat": [
+      10
+    ],
+    "threaten": [
+      10
+    ],
+    "threats": [
+      4
+    ],
+    "three": [
+      0,
+      2,
+      15,
+      17,
+      26,
+      29
+    ],
+    "through": [
+      21,
+      26
+    ],
+    "ticker": [
+      16,
+      27
+    ],
+    "tied": [
+      20
+    ],
+    "tier": [
+      36
+    ],
+    "time": [
+      0,
+      22,
+      37
+    ],
+    "timeline": [
+      20
+    ],
+    "timer": [
+      21
+    ],
+    "times": [
+      22,
+      23,
+      37
+    ],
+    "tip": [
+      1
+    ],
+    "title": [
+      34
+    ],
+    "tolerant": [
+      37
+    ],
+    "tolkeen": [
+      5,
+      11,
+      15,
+      20,
+      30,
+      37
+    ],
+    "tone": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      37
+    ],
+    "toronto": [
+      8,
+      37
+    ],
+    "toronto's": [
+      15
+    ],
+    "touch": [
+      37
+    ],
+    "town": [
+      3,
+      4,
+      13,
+      23,
+      25,
+      33,
+      37
+    ],
+    "towns": [
+      23
+    ],
+    "track": [
+      18,
+      23,
+      30
+    ],
+    "trade": [
+      6,
+      22,
+      23
+    ],
+    "tradeoff": [
+      36
+    ],
+    "trades": [
+      0,
+      16,
+      27
+    ],
+    "traditions": [
+      24
+    ],
+    "tragic": [
+      30
+    ],
+    "trails": [
+      18,
+      30
+    ],
+    "trained": [
+      25
+    ],
+    "transformers": [
+      33
+    ],
+    "trap": [
+      31
+    ],
+    "travel": [
+      14,
+      22,
+      23
+    ],
+    "traveler": [
+      8
+    ],
+    "tree": [
+      15,
+      23
+    ],
+    "trial": [
+      25
+    ],
+    "triangle": [
+      22
+    ],
+    "tries": [
+      19
+    ],
+    "trucks": [
+      24
+    ],
+    "true": [
+      6,
+      23,
+      29
+    ],
+    "truth": [
+      32
+    ],
+    "try": [
+      29
+    ],
+    "tsunamis": [
+      21
+    ],
+    "tundra": [
+      18
+    ],
+    "turn": [
+      30
+    ],
+    "twist": [
+      25,
+      26
+    ],
+    "two": [
+      22,
+      37
+    ],
+    "type": [
+      22,
+      36
+    ],
+    "under": [
+      23,
+      26,
+      31
+    ],
+    "uneasy": [
+      4,
+      27
+    ],
+    "unguided": [
+      36
+    ],
+    "uniforms": [
+      19
+    ],
+    "upper": [
+      9,
+      11
+    ],
+    "url": [
+      34
+    ],
+    "usa": [
+      37
+    ],
+    "usable": [
+      23
+    ],
+    "use": [
+      14,
+      16,
+      33,
+      34
+    ],
+    "useful": [
+      20
+    ],
+    "using": [
+      6
+    ],
+    "vacuum": [
+      20
+    ],
+    "vagabond": [
+      1
+    ],
+    "valley": [
+      6,
+      17,
+      37
+    ],
+    "vampire": [
+      12
+    ],
+    "vampires": [
+      37
+    ],
+    "vanishes": [
+      18
+    ],
+    "vassals": [
+      12
+    ],
+    "vault": [
+      27
+    ],
+    "vaults": [
+      21
+    ],
+    "vehicles": [
+      4,
+      36
+    ],
+    "vendor": [
+      9
+    ],
+    "via": [
+      24
+    ],
+    "vibro": [
+      36
+    ],
+    "victor": [
+      0,
+      8
+    ],
+    "village": [
+      32,
+      36
+    ],
+    "villages": [
+      23
+    ],
+    "visible": [
+      22,
+      37
+    ],
+    "volcanoes": [
+      21
+    ],
+    "voss": [
+      0,
+      31
+    ],
+    "wagon": [
+      23
+    ],
+    "walker": [
+      0,
+      1
+    ],
+    "walkers": [
+      22
+    ],
+    "wall": [
+      27
+    ],
+    "walls": [
+      13,
+      22
+    ],
+    "want": [
+      26,
+      28
+    ],
+    "wanted": [
+      23
+    ],
+    "wants": [
+      15,
+      28
+    ],
+    "war": [
+      4,
+      6,
+      7,
+      11,
+      15,
+      20,
+      22,
+      30,
+      31,
+      32,
+      36,
+      37
+    ],
+    "warfare": [
+      36
+    ],
+    "warlock": [
+      1,
+      24
+    ],
+    "warrior": [
+      2,
+      5
+    ],
+    "warriors": [
+      32
+    ],
+    "wartime": [
+      11
+    ],
+    "way": [
+      29
+    ],
+    "weak": [
+      5
+    ],
+    "weaponizes": [
+      24
+    ],
+    "weapons": [
+      9,
+      10,
+      17,
+      22,
+      24,
+      26,
+      36
+    ],
+    "wearing": [
+      19
+    ],
+    "week": [
+      25
+    ],
+    "weeks": [
+      23
+    ],
+    "weird": [
+      26,
+      33
+    ],
+    "weirdness": [
+      23,
+      37
+    ],
+    "wellington": [
+      9
+    ],
+    "were": [
+      21
+    ],
+    "west": [
+      1,
+      23
+    ],
+    "western": [
+      33,
+      37
+    ],
+    "what": [
+      26,
+      30,
+      34,
+      37
+    ],
+    "when": [
+      14,
+      21,
+      23,
+      26,
+      30,
+      36,
+      37
+    ],
+    "whenever": [
+      33
+    ],
+    "where": [
+      22,
+      26
+    ],
+    "whether": [
+      32
+    ],
+    "white": [
+      22
+    ],
+    "whiteout": [
+      28
+    ],
+    "who": [
+      0,
+      15,
+      25,
+      32,
+      37
+    ],
+    "whoever": [
+      29
+    ],
+    "whole": [
+      25
+    ],
+    "wholesale": [
+      34,
+      35
+    ],
+    "why": [
+      29
+    ],
+    "wide": [
+      3,
+      9
+    ],
+    "widen": [
+      19
+    ],
+    "wiki": [
+      34,
+      37
+    ],
+    "wikipedia": [
+      0,
+      1,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      20,
+      21,
+      22,
+      24,
+      34,
+      36,
+      37
+    ],
+    "wild": [
+      19
+    ],
+    "wilder": [
+      20
+    ],
+    "wilderness": [
+      1
+    ],
+    "wildfire": [
+      29
+    ],
+    "wilds": [
+      14,
+      18,
+      23,
+      37
+    ],
+    "will": [
+      29,
+      32
+    ],
+    "window": [
+      25,
+      26
+    ],
+    "wing": [
+      0
+    ],
+    "winter": [
+      18,
+      23,
+      37
+    ],
+    "wire": [
+      33
+    ],
+    "with": [
+      2,
+      4,
+      8,
+      11,
+      15,
+      19,
+      22,
+      23,
+      26,
+      29,
+      31,
+      32,
+      33,
+      34,
+      37
+    ],
+    "without": [
+      31
+    ],
+    "witnesses": [
+      33
+    ],
+    "wizard": [
+      1,
+      6,
+      8,
+      37
+    ],
+    "wizardry": [
+      8,
+      10,
+      24
+    ],
+    "women": [
+      2,
+      32
+    ],
+    "woods": [
+      29
+    ],
+    "work": [
+      26,
+      34
+    ],
+    "works": [
+      34
+    ],
+    "world": [
+      1,
+      2,
+      37
+    ],
+    "worth": [
+      30
+    ],
+    "wounds": [
+      32
+    ],
+    "wrong": [
+      37
+    ],
+    "www": [
+      34
+    ],
+    "xiticix": [
+      14,
+      23
+    ],
+    "years": [
+      21,
+      36
+    ],
+    "yet": [
+      19
+    ],
+    "york": [
+      23
+    ],
+    "you": [
+      30,
+      37
+    ],
+    "zero": [
+      30
+    ],
+    "zone": [
+      6,
+      17,
+      23,
+      29,
+      37
+    ]
+  },
+  "stats": {
+    "documents": 38,
+    "terms": 1534,
+    "total_chars": 29924
+  }
+}

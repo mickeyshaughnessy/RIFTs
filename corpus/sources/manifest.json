@@ -1,0 +1,70 @@
+[
+  {
+    "id": "wikipedia-rifts",
+    "title": "Rifts (role-playing game)",
+    "url": "https://en.wikipedia.org/wiki/Rifts_(role-playing_game)",
+    "type": "encyclopedia",
+    "license_note": "CC BY-SA Wikipedia text summarized/paraphrased; link for full article",
+    "retrieved": "2026-08-06",
+    "topics": [
+      "overview",
+      "setting",
+      "north_america",
+      "system",
+      "publications"
+    ]
+  },
+  {
+    "id": "palladium-what-is-rifts",
+    "title": "What is Rifts\u00ae?",
+    "url": "https://palladiumbooks.com/what-is-riftsr/",
+    "type": "official_promo",
+    "license_note": "Official promotional copy; short fair-use excerpts only",
+    "retrieved": "2026-08-06",
+    "topics": [
+      "overview",
+      "megaverse",
+      "publishing_history"
+    ]
+  },
+  {
+    "id": "1d6chan-rifts",
+    "title": "RIFTS (1d6chan)",
+    "url": "https://1d6chan.miraheze.org/wiki/RIFTS",
+    "type": "fan_wiki",
+    "license_note": "Fan wiki commentary; paraphrased summaries for structural index",
+    "retrieved": "2026-08-06",
+    "topics": [
+      "factions",
+      "occs",
+      "races",
+      "setting"
+    ]
+  },
+  {
+    "id": "rifts-fandom",
+    "title": "Rifts Wiki (Fandom)",
+    "url": "https://rifts.fandom.com/wiki/Rifts_Wiki",
+    "type": "fan_wiki",
+    "license_note": "Community wiki; used for navigation/topic lists, not full dump",
+    "retrieved": "2026-08-06",
+    "topics": [
+      "catalog",
+      "occs",
+      "ley_lines"
+    ]
+  },
+  {
+    "id": "grok-synthesis",
+    "title": "Grok-authored synthesis & scenarios",
+    "url": null,
+    "type": "original",
+    "license_note": "Original text for this repo (MIT); non-canon unless marked",
+    "retrieved": "2026-08-06",
+    "topics": [
+      "scenarios",
+      "hooks",
+      "gaps"
+    ]
+  }
+]

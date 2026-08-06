@@ -1,0 +1,148 @@
+[
+  {
+    "id": "sc_01_literacy_cell",
+    "title": "The Last Free Library",
+    "region": "chi_town_burbs",
+    "era": "classic_101",
+    "tone": "grim",
+    "factions": [
+      "coalition_states",
+      "black_market"
+    ],
+    "hooks": [
+      "investigation",
+      "escort",
+      "moral_choice"
+    ]
+  },
+  {
+    "id": "sc_02_arch_pulse",
+    "title": "Eleven Minutes Under the Arch",
+    "region": "st_louis_gateway",
+    "era": "classic_101",
+    "tone": "weird",
+    "factions": [
+      "coalition_states",
+      "federation_of_magic"
+    ],
+    "hooks": [
+      "dimensional",
+      "heist",
+      "race_against_time"
+    ]
+  },
+  {
+    "id": "sc_03_madhaven_signal",
+    "title": "Stock Ticker of Souls",
+    "region": "madhaven",
+    "era": "classic_101",
+    "tone": "horror",
+    "factions": [
+      "lazlo",
+      "splugorth_atlantis"
+    ],
+    "hooks": [
+      "dungeon",
+      "horror",
+      "rescue"
+    ]
+  },
+  {
+    "id": "sc_04_lake_erie_ghost",
+    "title": "Ghost Freighter on Erie",
+    "region": "northern_frontier_ne",
+    "era": "classic_101",
+    "tone": "adventure",
+    "factions": [
+      "northern_gun",
+      "free_quebec",
+      "black_market"
+    ],
+    "hooks": [
+      "investigation",
+      "naval",
+      "double_cross"
+    ]
+  },
+  {
+    "id": "sc_05_nexus_auction",
+    "title": "Auction at the Newborn Nexus",
+    "region": "magic_zone",
+    "era": "classic_101",
+    "tone": "political",
+    "factions": [
+      "federation_of_magic",
+      "cyber_knights"
+    ],
+    "hooks": [
+      "politics",
+      "combat",
+      "negotiation"
+    ]
+  },
+  {
+    "id": "sc_06_dog_boy_conscience",
+    "title": "Pack Order Zero",
+    "region": "chi_town_burbs",
+    "era": "tolkeen_war",
+    "tone": "tragic",
+    "factions": [
+      "coalition_states",
+      "tolkeen"
+    ],
+    "hooks": [
+      "moral_choice",
+      "pursuit",
+      "defection"
+    ]
+  },
+  {
+    "id": "sc_07_quebec_duel",
+    "title": "Chrome on the Seaway",
+    "region": "northern_frontier_ne",
+    "era": "classic_101",
+    "tone": "action",
+    "factions": [
+      "free_quebec",
+      "coalition_states"
+    ],
+    "hooks": [
+      "duel",
+      "border_war",
+      "honor"
+    ]
+  },
+  {
+    "id": "sc_08_shemarrian_false_flag",
+    "title": "The Women Who Don't Bleed",
+    "region": "northern_frontier_ne",
+    "era": "classic_101",
+    "tone": "mystery",
+    "factions": [
+      "archies_three",
+      "cyber_knights"
+    ],
+    "hooks": [
+      "mystery",
+      "robots",
+      "conspiracy"
+    ]
+  },
+  {
+    "id": "sc_09_appalachian_line",
+    "title": "Blue Wire Ridge",
+    "region": "northern_frontier_ne",
+    "era": "classic_101",
+    "tone": "weird",
+    "factions": [
+      "archies_three",
+      "black_market",
+      "free_quebec"
+    ],
+    "hooks": [
+      "investigation",
+      "conspiracy",
+      "rift_event"
+    ]
+  }
+]

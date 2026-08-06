@@ -1,0 +1,26 @@
+[
+  {
+    "id": "wikipedia-rifts",
+    "status": "ok",
+    "path": "corpus/sources/snapshots/wikipedia-rifts.json"
+  },
+  {
+    "id": "palladium-what-is-rifts",
+    "status": "ok",
+    "path": "corpus/sources/snapshots/palladium-what-is-rifts.json"
+  },
+  {
+    "id": "1d6chan-rifts",
+    "status": "ok",
+    "path": "corpus/sources/snapshots/1d6chan-rifts.json"
+  },
+  {
+    "id": "rifts-fandom",
+    "status": "error",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "id": "grok-synthesis",
+    "status": "skipped_no_url"
+  }
+]

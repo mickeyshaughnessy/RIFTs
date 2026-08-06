@@ -1,0 +1,58 @@
+{
+  "regions": [
+    "northeast",
+    "midwest",
+    "magic_zone",
+    "great_lakes",
+    "southwest",
+    "mexico",
+    "southeast",
+    "canada",
+    "atlantis",
+    "global",
+    "megaverse"
+  ],
+  "categories": [
+    "wiki",
+    "lore",
+    "factions",
+    "locations",
+    "characters",
+    "technology",
+    "magic",
+    "scenarios",
+    "sources"
+  ],
+  "tones": [
+    "grim",
+    "hopeful",
+    "horror",
+    "weird",
+    "action",
+    "political",
+    "tragic",
+    "adventure",
+    "mystery"
+  ],
+  "hook_types": [
+    "escort",
+    "heist",
+    "investigation",
+    "siege",
+    "rift_event",
+    "moral_choice",
+    "dungeon",
+    "diplomacy",
+    "hunt",
+    "rescue",
+    "conspiracy",
+    "war"
+  ],
+  "era_modes": [
+    "early_pa",
+    "classic_101",
+    "tolkeen_war",
+    "aftermath",
+    "minion_war"
+  ]
+}

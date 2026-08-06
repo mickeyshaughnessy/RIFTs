@@ -1,0 +1,57 @@
+[
+  {
+    "id": "coalition_states",
+    "name": "Coalition States",
+    "file": "corpus/factions/coalition_states.md"
+  },
+  {
+    "id": "free_quebec",
+    "name": "Free Quebec",
+    "file": "corpus/factions/free_quebec.md"
+  },
+  {
+    "id": "federation_of_magic",
+    "name": "Federation of Magic",
+    "file": "corpus/factions/federation_of_magic.md"
+  },
+  {
+    "id": "lazlo",
+    "name": "Lazlo",
+    "file": "corpus/factions/lazlo.md"
+  },
+  {
+    "id": "northern_gun",
+    "name": "Northern Gun",
+    "file": "corpus/factions/northern_gun.md"
+  },
+  {
+    "id": "cyber_knights",
+    "name": "Cyber-Knights",
+    "file": "corpus/factions/cyber_knights.md"
+  },
+  {
+    "id": "splugorth_atlantis",
+    "name": "Splugorth / Atlantis",
+    "file": "corpus/factions/splugorth_atlantis.md"
+  },
+  {
+    "id": "vampire_kingdoms",
+    "name": "Vampire Kingdoms",
+    "file": "corpus/factions/vampire_kingdoms.md"
+  },
+  {
+    "id": "tolkeen",
+    "name": "Tolkeen",
+    "file": "corpus/factions/tolkeen.md"
+  },
+  {
+    "id": "black_market",
+    "name": "Black Market",
+    "file": "corpus/factions/black_market.md"
+  },
+  {
+    "id": "archies_three",
+    "name": "A.R.C.H.I.E. Three",
+    "file": "corpus/factions/archies_three.md"
+  }
+]
