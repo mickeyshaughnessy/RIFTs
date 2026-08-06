@@ -548,3 +548,18 @@ Unofficial. Fan project. Buy the books.
 *The Megaverse is bigger than one sky — keep the rifts open for your table.*
 
 *Images on DigitalOcean Spaces bucket `mithril-media`, prefix `RIFTs/images/`.*
+
+---
+
+## Play online (text-only)
+
+**Live:** [https://themithrilcompany.com/rifts.html](https://themithrilcompany.com/rifts.html)
+
+Hosted via TheUSDX Flask app on the Mithril Company VM. Optional AI narration:
+`POST /api/rifts/narrate` (Grok/xAI when `XAI_API_KEY` is set, else OpenRouter).
+
+```bash
+./deploy.sh          # sync this repo to /var/www/RIFTs
+# then in TheUSDX:
+./deploy.sh          # pull + restart usdx.service
+```
