@@ -7,3 +7,7 @@ venv/
 *.egg-info/
 .pytest_cache/
 node_modules/
+
+# local secrets
+config.py
+.env

@@ -22,3 +22,15 @@ soul mortgaged. Splugorth brokers have noticed the liquidity.
 - Shut down AI (kill the market; strand mortgaged souls)
 - Bargain (free some souls; AI survives as uneasy ally)
 - Sell access to Splugorth (evil, profitable, campaign poison)
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![manhattan_skyline](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/manhattan_skyline.jpg)
+
+![circuit_board](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/circuit_board.jpg)
+
+![cyber_neon](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/cyber_neon.jpg)
+

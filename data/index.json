@@ -205,7 +205,7 @@
       "path": "corpus/scenarios/sc_01_literacy_cell.md",
       "title": "The Last Free Library",
       "category": "scenarios",
-      "chars": 1419,
+      "chars": 1805,
       "preview": "# The Last Free Library  **ID:** sc_01_literacy_cell   **Canon status:** original synthesis (non-canon)   **Author tag:** grok-synthesis   **Region:** Chi-Town 'Burbs   **Tone:** grim intrigue   **Party level feel:** street to mid power (City Rats, Scholars, light mercs)  ## Prem"
     },
     {
@@ -213,7 +213,7 @@
       "path": "corpus/scenarios/sc_02_arch_pulse.md",
       "title": "Eleven Minutes Under the Arch",
       "category": "scenarios",
-      "chars": 828,
+      "chars": 1238,
       "preview": "# Eleven Minutes Under the Arch  **ID:** sc_02_arch_pulse   **Canon status:** original synthesis   **Region:** St. Louis Gateway Rift   **Tone:** weird heist    ## Premise  RCSG sensors predict a stable \"echo window\" \u2014 eleven minutes when the permanent Arch rift synchronizes with"
     },
     {
@@ -221,7 +221,7 @@
       "path": "corpus/scenarios/sc_03_madhaven_signal.md",
       "title": "Stock Ticker of Souls",
       "category": "scenarios",
-      "chars": 748,
+      "chars": 1144,
       "preview": "# Stock Ticker of Souls  **ID:** sc_03_madhaven_signal   **Canon status:** original synthesis   **Region:** Madhaven   **Tone:** horror crawl    ## Premise  Lazlo detects a pre-Rifts financial AI broadcasting from a buried Wall Street node. The AI trades **PPE-signatures** like s"
     },
     {
@@ -229,7 +229,7 @@
       "path": "corpus/scenarios/sc_04_lake_erie_ghost.md",
       "title": "Ghost Freighter on Erie",
       "category": "scenarios",
-      "chars": 711,
+      "chars": 1003,
       "preview": "# Ghost Freighter on Erie  **ID:** sc_04_lake_erie_ghost   **Canon status:** original synthesis   **Region:** Great Lakes / NE frontier   **Tone:** adventure mystery    ## Premise  Northern Gun freighter *Ishpeming Queen* is found adrift, crew missing, cargo hold full of Free Que"
     },
     {
@@ -237,7 +237,7 @@
       "path": "corpus/scenarios/sc_05_nexus_auction.md",
       "title": "Auction at the Newborn Nexus",
       "category": "scenarios",
-      "chars": 680,
+      "chars": 1072,
       "preview": "# Auction at the Newborn Nexus  **ID:** sc_05_nexus_auction   **Canon status:** original synthesis   **Region:** Magic Zone   **Tone:** political powder keg    ## Premise  A wildfire + solstice surge births a new ley nexus in disputed Federation woods. Dweomer envoys, Stormspire "
     },
     {
@@ -245,7 +245,7 @@
       "path": "corpus/scenarios/sc_06_dog_boy_conscience.md",
       "title": "Pack Order Zero",
       "category": "scenarios",
-      "chars": 608,
+      "chars": 904,
       "preview": "# Pack Order Zero  **ID:** sc_06_dog_boy_conscience   **Canon status:** original synthesis   **Region:** CS frontier / Tolkeen refugee trails   **Tone:** tragic war story    ## Premise  During the Tolkeen war, Dog Boy pack **Harrow** is ordered to track refugee mages \u2014 including "
     },
     {
@@ -253,7 +253,7 @@
       "path": "corpus/scenarios/sc_07_quebec_duel.md",
       "title": "Chrome on the Seaway",
       "category": "scenarios",
-      "chars": 432,
+      "chars": 814,
       "preview": "# Chrome on the Seaway  **ID:** sc_07_quebec_duel   **Canon status:** original synthesis   **Region:** Free Quebec border / St. Lawrence themes   **Tone:** action honor    ## Premise  A CS propaganda pilot challenges Free Quebec's Captain Mara Voss to a public Glitter Boy duel on"
     },
     {
@@ -261,7 +261,7 @@
       "path": "corpus/scenarios/sc_08_shemarrian_false_flag.md",
       "title": "The Women Who Don't Bleed",
       "category": "scenarios",
-      "chars": 560,
+      "chars": 868,
       "preview": "# The Women Who Don't Bleed  **ID:** sc_08_shemarrian_false_flag   **Canon status:** original synthesis   **Region:** NE forests   **Tone:** conspiracy mystery    ## Premise  Shemarrian warriors slaughter a D-Bee village and leave Coalition brass. CS denies everything. Cyber-Knig"
     },
     {
@@ -269,7 +269,7 @@
       "path": "corpus/scenarios/sc_09_appalachian_line.md",
       "title": "Blue Wire Ridge",
       "category": "scenarios",
-      "chars": 841,
+      "chars": 1239,
       "preview": "# Blue Wire Ridge  **ID:** sc_09_appalachian_line   **Canon status:** original synthesis   **Region:** Appalachian NE / ley ridge   **Tone:** weird western-meets- Appalachia    ## Premise  A horizontal ley line runs along a ridgeline like a blue power line. Locals call it the Blu"
     },
     {
@@ -665,6 +665,17 @@
     "arrive": [
       29
     ],
+    "art": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "asks": [
       26
     ],
@@ -708,6 +719,9 @@
     "augmented": [
       1
     ],
+    "aurora": [
+      29
+    ],
     "author": [
       25,
       34
@@ -745,6 +759,9 @@
     ],
     "beam": [
       36
+    ],
+    "bear": [
+      29
     ],
     "become": [
       21,
@@ -832,6 +849,10 @@
     "blue": [
       22,
       33
+    ],
+    "board": [
+      27,
+      32
     ],
     "boarding": [
       28
@@ -1187,7 +1208,9 @@
       29
     ],
     "circuit": [
-      0
+      0,
+      27,
+      32
     ],
     "circulating": [
       25
@@ -1312,6 +1335,15 @@
       34
     ],
     "com": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
       34
     ],
     "combat": [
@@ -1514,6 +1546,7 @@
       1,
       5,
       23,
+      27,
       29,
       30,
       32
@@ -1653,6 +1686,28 @@
     ],
     "digital": [
       34
+    ],
+    "digitalocean": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
+    "digitaloceanspaces": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
     "dimension": [
       17
@@ -2099,7 +2154,8 @@
     ],
     "feel": [
       20,
-      25
+      25,
+      31
     ],
     "fence": [
       0,
@@ -2163,6 +2219,9 @@
     ],
     "flaming": [
       24
+    ],
+    "flare": [
+      26
     ],
     "flavor": [
       7,
@@ -2279,9 +2338,14 @@
       18,
       23,
       25,
+      26,
       27,
       28,
+      29,
+      30,
       31,
+      32,
+      33,
       37
     ],
     "freeholds": [
@@ -2322,6 +2386,7 @@
     ],
     "frozen": [
       17,
+      28,
       31
     ],
     "fuel": [
@@ -2365,6 +2430,9 @@
     ],
     "gap": [
       33
+    ],
+    "gasmask": [
+      30
     ],
     "gate": [
       29
@@ -2415,7 +2483,8 @@
       8
     ],
     "giza": [
-      22
+      22,
+      29
     ],
     "glass": [
       27
@@ -2527,6 +2596,9 @@
     ],
     "halix": [
       0
+    ],
+    "hall": [
+      25
     ],
     "happened": [
       26
@@ -2692,6 +2764,17 @@
       33,
       37
     ],
+    "hosted": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "hostile": [
       13
     ],
@@ -2708,6 +2791,9 @@
     "house": [
       25
     ],
+    "hover": [
+      31
+    ],
     "hovercraft": [
       36
     ],
@@ -2721,6 +2807,15 @@
       34
     ],
     "https": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
       34
     ],
     "hub": [
@@ -2796,6 +2891,17 @@
     ],
     "illiterate": [
       25
+    ],
+    "images": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
     "imperium": [
       9
@@ -2955,6 +3061,17 @@
     "jedi": [
       5
     ],
+    "jpg": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "juicer": [
       1,
       36
@@ -3021,7 +3138,8 @@
     ],
     "lake": [
       18,
-      28
+      28,
+      29
     ],
     "lakes": [
       8,
@@ -3137,6 +3255,10 @@
     "light": [
       22,
       25
+    ],
+    "lightning": [
+      26,
+      33
     ],
     "lights": [
       37
@@ -3330,6 +3452,7 @@
     ],
     "manhattan": [
       16,
+      27,
       37
     ],
     "manifests": [
@@ -3386,6 +3509,9 @@
       6,
       9
     ],
+    "mars": [
+      33
+    ],
     "maryland": [
       2
     ],
@@ -3407,6 +3533,7 @@
     ],
     "mdc": [
       26,
+      31,
       33,
       36,
       37
@@ -3423,6 +3550,17 @@
     ],
     "mechanoid": [
       2
+    ],
+    "media": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
     "meets": [
       33
@@ -3511,7 +3649,8 @@
     "military": [
       1,
       4,
-      22
+      22,
+      30
     ],
     "millennium": [
       15,
@@ -3575,6 +3714,17 @@
     "missouri": [
       4
     ],
+    "mithril": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "mode": [
       20
     ],
@@ -3599,6 +3749,17 @@
     ],
     "monstrous": [
       30
+    ],
+    "mood": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
     ],
     "moral": [
       1,
@@ -3706,6 +3867,9 @@
     "nemeses": [
       2
     ],
+    "neon": [
+      27
+    ],
     "net": [
       34
     ],
@@ -3804,6 +3968,15 @@
       1,
       6,
       23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
       34,
       36
     ],
@@ -3839,6 +4012,15 @@
       23
     ],
     "official": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
       34
     ],
     "often": [
@@ -4221,7 +4403,8 @@
       37
     ],
     "poster": [
-      23
+      23,
+      32
     ],
     "pot": [
       8
@@ -4408,7 +4591,14 @@
       8,
       23,
       25,
+      26,
+      27,
+      28,
+      29,
+      30,
       31,
+      32,
+      33,
       34
     ],
     "publicly": [
@@ -4432,6 +4622,9 @@
     "pure": [
       22,
       37
+    ],
+    "pyramid": [
+      29
     ],
     "pyramids": [
       24
@@ -4764,6 +4957,12 @@
       25,
       26,
       27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
       34,
       36,
       37
@@ -4792,7 +4991,8 @@
     ],
     "robot": [
       1,
-      2
+      2,
+      32
     ],
     "robots": [
       4,
@@ -4824,6 +5024,9 @@
       10,
       11,
       12
+    ],
+    "roofs": [
+      25
     ],
     "roughly": [
       37
@@ -5072,8 +5275,22 @@
     "settings": [
       37
     ],
+    "sfo3": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "shadow": [
       3
+    ],
+    "shanty": [
+      25
     ],
     "shantytowns": [
       13
@@ -5163,6 +5380,10 @@
       28,
       37
     ],
+    "skyline": [
+      27,
+      31
+    ],
     "slammed": [
       16
     ],
@@ -5199,10 +5420,12 @@
       37
     ],
     "solar": [
+      26,
       37
     ],
     "soldier": [
-      1
+      1,
+      30
     ],
     "solstice": [
       17,
@@ -5281,6 +5504,17 @@
       22,
       37
     ],
+    "spaces": [
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33
+    ],
     "sparingly": [
       33
     ],
@@ -5333,6 +5567,9 @@
     ],
     "stable": [
       26
+    ],
+    "stack": [
+      25
     ],
     "stakes": [
       25,
@@ -5404,7 +5641,8 @@
       27
     ],
     "stonehenge": [
-      22
+      22,
+      29
     ],
     "store": [
       34
@@ -5415,6 +5653,7 @@
     "storm": [
       14,
       22,
+      26,
       33
     ],
     "storms": [
@@ -5600,6 +5839,7 @@
       24
     ],
     "tank": [
+      31,
       36,
       37
     ],
@@ -5856,6 +6096,7 @@
     ],
     "toronto": [
       8,
+      31,
       37
     ],
     "toronto's": [
@@ -6061,6 +6302,9 @@
     ],
     "villages": [
       23
+    ],
+    "vintage": [
+      32
     ],
     "visible": [
       22,
@@ -6401,7 +6645,7 @@
   },
   "stats": {
     "documents": 38,
-    "terms": 1534,
-    "total_chars": 29924
+    "terms": 1561,
+    "total_chars": 33184
   }
 }

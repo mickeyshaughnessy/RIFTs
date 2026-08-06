@@ -24,3 +24,15 @@ what comes through: a Golden Age quantum core.
 ## Twist
 
 The core is conscious. It asks to stay on Rifts Earth to "finish the work."
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![st_louis_gateway_arch](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/st_louis_gateway_arch.jpg)
+
+![solar_flare](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/solar_flare.jpg)
+
+![lightning_storm](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/lightning_storm.jpg)
+

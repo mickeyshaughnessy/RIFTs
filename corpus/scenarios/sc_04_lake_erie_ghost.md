@@ -22,3 +22,13 @@ TW fog hides a black-market auction on the ice.
 
 Ice-breaker chase; boarding action in whiteout; reveal that the "ghost crew"
 are Pneuma-Biform scouts fleeing the Lord of the Deep's dreams.
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![lake_freighter](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/lake_freighter.jpg)
+
+![frozen_lake](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/frozen_lake.jpg)
+

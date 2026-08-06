@@ -16,3 +16,13 @@ whether the PCs will start a war he can harvest robots from.
 - No blood on Shemarrian "wounds"
 - Dinosaur mounts with serial-like microstamps
 - A scavenger named Hagan-adjacent contacts the party with "ideas"
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![vintage_robot_poster](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/vintage_robot_poster.jpg)
+
+![circuit_board](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/circuit_board.jpg)
+

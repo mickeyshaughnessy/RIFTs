@@ -37,3 +37,15 @@ If it lives, the PCs become permanent CS persons-of-interest.
 - Black Market favors
 - A single pre-Rifts atlas (priceless to Lazlo)
 - Optional: CS bounty on the party's heads (campaign fuel)
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![shanty_roofs](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/shanty_roofs.jpg)
+
+![books_stack](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/books_stack.jpg)
+
+![library_hall](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/library_hall.jpg)
+

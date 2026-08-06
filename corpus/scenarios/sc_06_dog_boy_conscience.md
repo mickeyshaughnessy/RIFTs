@@ -20,3 +20,13 @@ PCs may be CS auxiliaries, mercs, Cyber-Knights, or refugees.
 ## Theme
 
 What is loyalty worth when the law is monstrous?
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![military_dog](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/military_dog.jpg)
+
+![gasmask_soldier](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/gasmask_soldier.jpg)
+

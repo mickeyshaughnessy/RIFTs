@@ -23,3 +23,15 @@ think the ridge is a doorway home.
 
 - Use MDC sparingly in town; the horror is social first.
 - Reward clever PPE management over Boom Gun diplomacy.
+
+
+## Mood images
+
+Free public media (not official Rifts art). Hosted on DigitalOcean Spaces.
+
+![appalachian_ridge](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/appalachian_ridge.jpg)
+
+![mars_rift](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/mars_rift.jpg)
+
+![lightning_storm](https://mithril-media.sfo3.digitaloceanspaces.com/RIFTs/images/lightning_storm.jpg)
+
